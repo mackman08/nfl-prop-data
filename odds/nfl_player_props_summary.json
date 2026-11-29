@@ -1,10 +1,10 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 522,
-      "Receiving Yards": 1719,
-      "Receptions": 839,
-      "Rushing Yards": 772
+      "Passing Yards": 524,
+      "Receiving Yards": 1727,
+      "Receptions": 842,
+      "Rushing Yards": 785
     },
     "FanDuel": {
       "Passing Yards": 21,
@@ -69,20 +69,20 @@
     "Washington Commanders @ Arizona Cardinals"
   ],
   "markets": {
-    "Alt Passing Yards": 198,
-    "Alt Receiving Yards": 1322,
-    "Alt Receptions": 788,
-    "Alt Rushing Yards": 566,
-    "Passing Yards": 543,
-    "Receiving Yards": 1852,
-    "Receptions": 970,
-    "Rush + Receiving Yards": 462,
-    "Rushing Yards": 836
+    "Alt Passing Yards": 196,
+    "Alt Receiving Yards": 1320,
+    "Alt Receptions": 787,
+    "Alt Rushing Yards": 564,
+    "Passing Yards": 545,
+    "Receiving Yards": 1860,
+    "Receptions": 973,
+    "Rush + Receiving Yards": 467,
+    "Rushing Yards": 849
   },
   "sportsbooks": {
-    "DraftKings": 4314,
-    "FanDuel": 3223
+    "DraftKings": 4345,
+    "FanDuel": 3216
   },
-  "total_rows": 7537,
+  "total_rows": 7561,
   "validation_mode": "slate-size-agnostic"
 }
