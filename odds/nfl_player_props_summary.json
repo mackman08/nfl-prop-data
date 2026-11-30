@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 160,
-      "Receiving Yards": 759,
-      "Receptions": 384,
-      "Rushing Yards": 373
+      "Passing Yards": 59,
+      "Receiving Yards": 240,
+      "Receptions": 117,
+      "Rushing Yards": 94
     },
     "FanDuel": {
-      "Passing Yards": 9,
-      "Receiving Yards": 64,
-      "Receptions": 63,
-      "Rushing Yards": 31
+      "Passing Yards": 6,
+      "Receiving Yards": 28,
+      "Receptions": 28,
+      "Rushing Yards": 14
     }
   },
   "core_markets_present": [
@@ -21,44 +21,34 @@
   ],
   "duplicates": 0,
   "event_ids": [
-    "34118055",
     "34118109",
-    "34118118",
     "34118136",
-    "34118155",
     "36331651",
-    "36331655",
-    "36331657",
-    "36331658",
-    "36331659"
+    "36331659",
+    "36359276"
   ],
   "games": [
     "CAR Panthers @ TB Buccaneers",
     "Carolina Panthers @ Tampa Bay Buccaneers",
+    "Kansas City Chiefs @ Los Angeles Rams",
     "LV Raiders @ CLE Browns",
-    "Las Vegas Raiders @ Cleveland Browns",
-    "NE Patriots @ LA Chargers",
-    "New England Patriots @ Los Angeles Chargers",
-    "SEA Seahawks @ SF 49ers",
-    "Seattle Seahawks @ San Francisco 49ers",
-    "WAS Commanders @ ARI Cardinals",
-    "Washington Commanders @ Arizona Cardinals"
+    "Las Vegas Raiders @ Cleveland Browns"
   ],
   "markets": {
-    "Alt Passing Yards": 81,
-    "Alt Receiving Yards": 602,
-    "Alt Receptions": 354,
-    "Alt Rushing Yards": 264,
-    "Passing Yards": 169,
-    "Receiving Yards": 823,
-    "Receptions": 447,
-    "Rush + Receiving Yards": 248,
-    "Rushing Yards": 404
+    "Alt Passing Yards": 44,
+    "Alt Receiving Yards": 286,
+    "Alt Receptions": 159,
+    "Alt Rushing Yards": 93,
+    "Passing Yards": 65,
+    "Receiving Yards": 268,
+    "Receptions": 145,
+    "Rush + Receiving Yards": 77,
+    "Rushing Yards": 108
   },
   "sportsbooks": {
-    "DraftKings": 1924,
-    "FanDuel": 1468
+    "DraftKings": 587,
+    "FanDuel": 658
   },
-  "total_rows": 3392,
+  "total_rows": 1245,
   "validation_mode": "slate-size-agnostic"
 }
