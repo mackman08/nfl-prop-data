@@ -23,7 +23,7 @@
     "fanDuel_matchup_rows": 0,
     "draftKings_matchup_rows": 416
   },
-  "screened_eligible_player_market_count": 22,
+  "screened_eligible_player_market_count": 21,
   "qualification_rule": "Market HR >= 6/10 OR at least one fixed ladder threshold >= 8/10; market HR unavailable where no FanDuel main line exists",
   "qualifying_player_market_count": 8,
   "records": [
