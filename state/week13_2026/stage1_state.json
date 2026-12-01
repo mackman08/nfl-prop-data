@@ -18,7 +18,7 @@
     "primary_book": "FanDuel unavailable for this game in source snapshot",
     "fallback_book": "DraftKings"
   },
-  "screened_universe_count": 23,
+  "screened_universe_count": 20,
   "qualifying_player_market_count": 13,
   "qualification_rule": "Market HR >= 6/10 OR at least one fixed ladder threshold >= 8/10",
   "ladder_definitions": {
