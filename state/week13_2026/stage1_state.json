@@ -1,0 +1,518 @@
+{
+  "stage": 1,
+  "season": 2026,
+  "week": 13,
+  "scope": "Thursday only",
+  "historical_sample": "L10",
+  "historical_cutoff": "Completion of the final scheduled game of Week 12 (2026-11-30)",
+  "record_count": 13,
+  "state_id": "STATE-1-W13-2026-THU-L10",
+  "parent_state_id": "STATE-0-W13-2026-THU-L10",
+  "methodology_version": "V7.2.9 — Price Target Core",
+  "sportsbook_authorization": "User explicitly authorized DraftKings fallback on 2026-12-01",
+  "source_snapshot": {
+    "historical_file": "data/nfl_prop_model.txt",
+    "historical_blob_sha": "7b2909a620e92b8d66b61c5412a6210158ea41a5",
+    "sportsbook_file": "odds/nfl_player_props_latest.csv",
+    "sportsbook_blob_sha": "d5b10213b6032eb50ca43b83072ef3859238041f",
+    "primary_book": "FanDuel unavailable for this game in source snapshot",
+    "fallback_book": "DraftKings"
+  },
+  "screened_universe_count": 23,
+  "qualifying_player_market_count": 13,
+  "qualification_rule": "Market HR >= 6/10 OR at least one fixed ladder threshold >= 8/10",
+  "ladder_definitions": {
+    "Passing Yards": [
+      150,
+      175,
+      200,
+      225,
+      250,
+      300
+    ],
+    "Rushing Yards": [
+      20,
+      30,
+      40,
+      50,
+      60,
+      75,
+      100
+    ],
+    "Receiving Yards": [
+      20,
+      30,
+      40,
+      50,
+      60,
+      75,
+      100
+    ],
+    "Receptions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "records": [
+    {
+      "player": "Patrick Mahomes",
+      "player_id": "00-0033873",
+      "team": "KC",
+      "position": "QB",
+      "market": {
+        "line": 249.5,
+        "price": -113,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        324,
+        348,
+        242,
+        321,
+        165,
+        272,
+        225,
+        246,
+        382,
+        184
+      ],
+      "market_hr": "5/10",
+      "p15_20": 188.25,
+      "ladder": {
+        "150": "10/10",
+        "175": "9/10",
+        "200": "8/10",
+        "225": "8/10",
+        "250": "5/10",
+        "300": "4/10"
+      },
+      "qualifier": "Strong ladder evidence (150+, 175+, 200+, 225+ ≥8/10)"
+    },
+    {
+      "player": "Matthew Stafford",
+      "player_id": "00-0026498",
+      "team": "LA",
+      "position": "QB",
+      "market": {
+        "line": 210.5,
+        "price": -113,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        249,
+        228,
+        157,
+        195,
+        222,
+        383,
+        317,
+        390,
+        327,
+        155
+      ],
+      "market_hr": "7/10",
+      "p15_20": 189.3,
+      "ladder": {
+        "150": "10/10",
+        "175": "8/10",
+        "200": "7/10",
+        "225": "6/10",
+        "250": "4/10",
+        "300": "4/10"
+      },
+      "qualifier": "Market HR ≥6/10"
+    },
+    {
+      "player": "Kenneth Walker III",
+      "player_id": "00-0038134",
+      "team": "KC",
+      "position": "RB",
+      "market": {
+        "line": 65.5,
+        "price": -113,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        102,
+        69,
+        36,
+        128,
+        177,
+        70,
+        117,
+        173,
+        97,
+        51
+      ],
+      "market_hr": "8/10",
+      "p15_20": 35.7,
+      "ladder": {
+        "20": "10/10",
+        "30": "10/10",
+        "40": "9/10",
+        "50": "9/10",
+        "60": "8/10",
+        "75": "6/10",
+        "100": "5/10"
+      },
+      "qualifier": "Market HR ≥6/10 and strong ladder evidence"
+    },
+    {
+      "player": "Kyren Williams",
+      "player_id": "00-0037840",
+      "team": "LA",
+      "position": "RB",
+      "market": {
+        "line": 38.5,
+        "price": -113,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        23,
+        45,
+        56,
+        99,
+        50,
+        49,
+        80,
+        88,
+        85,
+        41
+      ],
+      "market_hr": "9/10",
+      "p15_20": 45.85,
+      "ladder": {
+        "20": "10/10",
+        "30": "9/10",
+        "40": "9/10",
+        "50": "6/10",
+        "60": "4/10",
+        "75": "4/10",
+        "100": "0/10"
+      },
+      "qualifier": "Market HR ≥6/10 and strong ladder evidence"
+    },
+    {
+      "player": "Rashee Rice",
+      "player_id": "00-0039067",
+      "team": "KC",
+      "position": "WR",
+      "market": {
+        "line": 45.5,
+        "price": -114,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        53,
+        82,
+        49,
+        53,
+        88,
+        83,
+        19,
+        51,
+        34,
+        92
+      ],
+      "market_hr": "8/10",
+      "p15_20": null,
+      "ladder": {
+        "20": "9/10",
+        "30": "9/10",
+        "40": "8/10",
+        "50": "7/10",
+        "60": "4/10",
+        "75": "4/10",
+        "100": "0/10"
+      },
+      "qualifier": "Market HR ≥6/10 and strong ladder evidence",
+      "p15_status": "Unavailable — <20 games (19 available)"
+    },
+    {
+      "player": "Xavier Worthy",
+      "player_id": "00-0039894",
+      "team": "KC",
+      "position": "WR",
+      "market": {
+        "line": 19.5,
+        "price": -107,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        38,
+        0,
+        48,
+        13,
+        11,
+        73,
+        70,
+        20,
+        25,
+        18
+      ],
+      "market_hr": "6/10",
+      "p15_20": 12.7,
+      "ladder": {
+        "20": "6/10",
+        "30": "4/10",
+        "40": "3/10",
+        "50": "2/10",
+        "60": "2/10",
+        "75": "0/10",
+        "100": "0/10"
+      },
+      "qualifier": "Market HR ≥6/10"
+    },
+    {
+      "player": "Josh Downs",
+      "player_id": "00-0038997",
+      "team": "KC",
+      "position": "WR",
+      "market": {
+        "line": 34.5,
+        "price": -114,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        59,
+        53,
+        24,
+        23,
+        18,
+        40,
+        47,
+        16,
+        77,
+        72
+      ],
+      "market_hr": "6/10",
+      "p15_20": 15.55,
+      "ladder": {
+        "20": "8/10",
+        "30": "6/10",
+        "40": "6/10",
+        "50": "4/10",
+        "60": "2/10",
+        "75": "1/10",
+        "100": "0/10"
+      },
+      "qualifier": "Market HR ≥6/10 and 20+ ladder ≥8/10"
+    },
+    {
+      "player": "Tutu Atwell",
+      "player_id": "00-0036849",
+      "team": "LA",
+      "position": "WR",
+      "market": {
+        "line": 13.5,
+        "price": -107,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        31,
+        16,
+        52,
+        4,
+        8,
+        19,
+        19,
+        0,
+        9,
+        72
+      ],
+      "market_hr": "6/10",
+      "p15_20": 3.4,
+      "ladder": {
+        "20": "3/10",
+        "30": "3/10",
+        "40": "2/10",
+        "50": "2/10",
+        "60": "1/10",
+        "75": "0/10",
+        "100": "0/10"
+      },
+      "qualifier": "Market HR ≥6/10"
+    },
+    {
+      "player": "Travis Kelce",
+      "player_id": "00-0030506",
+      "team": "KC",
+      "position": "TE",
+      "market": {
+        "line": 49.5,
+        "price": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        74,
+        30,
+        72,
+        67,
+        44,
+        53,
+        15,
+        59,
+        101,
+        71
+      ],
+      "market_hr": "7/10",
+      "p15_20": 14.55,
+      "ladder": {
+        "20": "9/10",
+        "30": "9/10",
+        "40": "8/10",
+        "50": "7/10",
+        "60": "5/10",
+        "75": "1/10",
+        "100": "1/10"
+      },
+      "qualifier": "Market HR ≥6/10 and strong ladder evidence"
+    },
+    {
+      "player": "Rashee Rice",
+      "player_id": "00-0039067",
+      "team": "KC",
+      "position": "WR",
+      "market": {
+        "line": 3.5,
+        "price": -184,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        6,
+        5,
+        5,
+        7,
+        7,
+        4,
+        2,
+        7,
+        4,
+        8
+      ],
+      "market_hr": "9/10",
+      "p15_20": null,
+      "ladder": {
+        "2": "10/10",
+        "3": "9/10",
+        "4": "9/10",
+        "5": "7/10",
+        "6": "5/10",
+        "7": "4/10",
+        "8": "1/10"
+      },
+      "qualifier": "Market HR ≥6/10 and strong ladder evidence",
+      "p15_status": "Unavailable — <20 games (19 available)"
+    },
+    {
+      "player": "Xavier Worthy",
+      "player_id": "00-0039894",
+      "team": "KC",
+      "position": "WR",
+      "market": {
+        "line": 1.5,
+        "price": -233,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        2,
+        0,
+        6,
+        3,
+        3,
+        7,
+        4,
+        2,
+        5,
+        3
+      ],
+      "market_hr": "9/10",
+      "p15_20": 2,
+      "ladder": {
+        "2": "9/10",
+        "3": "7/10",
+        "4": "4/10",
+        "5": "3/10",
+        "6": "2/10",
+        "7": "1/10",
+        "8": "0/10"
+      },
+      "qualifier": "Market HR ≥6/10 and 2+ ladder ≥8/10"
+    },
+    {
+      "player": "Josh Downs",
+      "player_id": "00-0038997",
+      "team": "KC",
+      "position": "WR",
+      "market": {
+        "line": 2.5,
+        "price": -230,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        4,
+        4,
+        3,
+        4,
+        2,
+        4,
+        3,
+        3,
+        5,
+        7
+      ],
+      "market_hr": "9/10",
+      "p15_20": 2,
+      "ladder": {
+        "2": "10/10",
+        "3": "9/10",
+        "4": "6/10",
+        "5": "2/10",
+        "6": "1/10",
+        "7": "1/10",
+        "8": "0/10"
+      },
+      "qualifier": "Market HR ≥6/10 and strong ladder evidence"
+    },
+    {
+      "player": "Travis Kelce",
+      "player_id": "00-0030506",
+      "team": "KC",
+      "position": "TE",
+      "market": {
+        "line": 3.5,
+        "price": -217,
+        "sportsbook": "DraftKings"
+      },
+      "l10": [
+        6,
+        2,
+        4,
+        5,
+        4,
+        4,
+        2,
+        2,
+        9,
+        3
+      ],
+      "market_hr": "6/10",
+      "p15_20": 2,
+      "ladder": {
+        "2": "10/10",
+        "3": "7/10",
+        "4": "6/10",
+        "5": "3/10",
+        "6": "2/10",
+        "7": "1/10",
+        "8": "1/10"
+      },
+      "qualifier": "Market HR ≥6/10"
+    }
+  ]
+}
