@@ -5,7 +5,7 @@
   "scope": "Thursday only",
   "historical_sample": "L10",
   "historical_cutoff": "Completion of the final scheduled game of Week 12 (2026-11-30)",
-  "record_count": 13,
+  "record_count": 17,
   "state_id": "STATE-1-W13-2026-THU-L10",
   "parent_state_id": "STATE-0-W13-2026-THU-L10",
   "methodology_version": "V7.2.9 — Price Target Core",
@@ -18,7 +18,7 @@
     "primary_book": "FanDuel unavailable for this game in source snapshot",
     "fallback_book": "DraftKings"
   },
-  "screened_universe_count": 20,
+  "screened_universe_count": 24,
   "qualifying_player_market_count": 13,
   "qualification_rule": "Market HR >= 6/10 OR at least one fixed ladder threshold >= 8/10",
   "ladder_definitions": {
@@ -513,6 +513,174 @@
         "8": "1/10"
       },
       "qualifier": "Market HR ≥6/10"
+    },
+    {
+      "player": "Blake Corum",
+      "player_id": "00-0039738",
+      "team": "LA",
+      "position": "RB",
+      "source_data_weeks_available": "2026 W1-W10; no W11/W12 records in historical source",
+      "historical_sample_status": "PROVISIONAL — cannot lock L10 until Week 12 game log is incorporated",
+      "recent_external_context": "Week 12 reported 32 carries for 184 rushing yards; source dataset does not contain this row",
+      "p15_status": "Provisional; 20-game sample may shift when missing latest game log is incorporated",
+      "l10": [
+        100,
+        58,
+        73,
+        93,
+        42,
+        19,
+        14,
+        15,
+        79,
+        54
+      ],
+      "market": {
+        "line": 74.5,
+        "price": -112,
+        "sportsbook": "DraftKings"
+      },
+      "market_hr": "3/10",
+      "p15_20": 17.55,
+      "ladder": {
+        "20": "7/10",
+        "30": "7/10",
+        "40": "7/10",
+        "50": "6/10",
+        "60": "4/10",
+        "75": "3/10",
+        "100": "1/10"
+      },
+      "qualifies": false,
+      "qualification_note": "Does not meet current Stage 1 rule on available historical source data"
+    },
+    {
+      "player": "Blake Corum",
+      "player_id": "00-0039738",
+      "team": "LA",
+      "position": "RB",
+      "source_data_weeks_available": "2026 W1-W10; no W11/W12 records in historical source",
+      "historical_sample_status": "PROVISIONAL — cannot lock L10 until Week 12 game log is incorporated",
+      "recent_external_context": "Week 12 reported 32 carries for 184 rushing yards; source dataset does not contain this row",
+      "p15_status": "Provisional; 20-game sample may shift when missing latest game log is incorporated",
+      "l10": [
+        19,
+        0,
+        0,
+        8,
+        18,
+        53,
+        7,
+        0,
+        13,
+        0
+      ],
+      "market": {
+        "line": 14.5,
+        "price": -116,
+        "sportsbook": "DraftKings"
+      },
+      "market_hr": "3/10",
+      "p15_20": 0,
+      "ladder": {
+        "5": "6/10",
+        "10": "4/10",
+        "15": "3/10",
+        "20": "1/10",
+        "25": "1/10",
+        "30": "1/10",
+        "40": "1/10"
+      },
+      "qualifies": false,
+      "qualification_note": "Does not meet current Stage 1 rule on available historical source data"
+    },
+    {
+      "player": "Blake Corum",
+      "player_id": "00-0039738",
+      "team": "LA",
+      "position": "RB",
+      "source_data_weeks_available": "2026 W1-W10; no W11/W12 records in historical source",
+      "historical_sample_status": "PROVISIONAL — cannot lock L10 until Week 12 game log is incorporated",
+      "recent_external_context": "Week 12 reported 32 carries for 184 rushing yards; source dataset does not contain this row",
+      "p15_status": "Provisional; 20-game sample may shift when missing latest game log is incorporated",
+      "l10": [
+        3,
+        0,
+        0,
+        1,
+        2,
+        3,
+        1,
+        2,
+        1,
+        0
+      ],
+      "market": {
+        "line": 1.5,
+        "price": -237,
+        "sportsbook": "DraftKings"
+      },
+      "market_hr": "4/10",
+      "p15_20": 0,
+      "ladder": {
+        "1": "7/10",
+        "2": "4/10",
+        "3": "2/10",
+        "4": "0/10",
+        "5": "0/10",
+        "6": "0/10"
+      },
+      "qualifies": false,
+      "qualification_note": "Does not meet current Stage 1 rule on available historical source data"
+    },
+    {
+      "player": "Blake Corum",
+      "player_id": "00-0039738",
+      "team": "LA",
+      "position": "RB",
+      "source_data_weeks_available": "2026 W1-W10; no W11/W12 records in historical source",
+      "historical_sample_status": "PROVISIONAL — cannot lock L10 until Week 12 game log is incorporated",
+      "recent_external_context": "Week 12 reported 32 carries for 184 rushing yards; source dataset does not contain this row",
+      "p15_status": "Provisional; 20-game sample may shift when missing latest game log is incorporated",
+      "l10": [
+        119,
+        58,
+        73,
+        101,
+        60,
+        72,
+        21,
+        15,
+        92,
+        54
+      ],
+      "market": {
+        "line": 94.5,
+        "price": -111,
+        "sportsbook": "DraftKings"
+      },
+      "market_hr": "2/10",
+      "p15_20": 20.55,
+      "ladder": {
+        "40": "8/10",
+        "50": "8/10",
+        "60": "6/10",
+        "70": "5/10",
+        "80": "3/10",
+        "90": "3/10",
+        "100": "2/10",
+        "110": "1/10",
+        "120": "0/10"
+      },
+      "qualifies": false,
+      "qualification_note": "Provisional 40+/50+ ladder hits meet numeric threshold, but L10 is stale because Week 12 game is missing; do not treat as locked qualifier"
     }
+  ],
+  "manual_additions": [
+    "Blake Corum — manually added at user request; four markets retained for tracking, historical qualification provisional due missing latest Week 12 log"
+  ],
+  "data_quality_flags": [
+    "Blake Corum historical source contains 2026 Weeks 1-10 only; no Week 11/12 rows. Week 12 external report indicates 32 carries for 184 rushing yards, so available-source L10 is not the true most recent L10.",
+    "Blake Corum Rush + Receiving Yards 40+/50+ ladder counts on available-source sample must not be locked until Week 12 full receiving and rushing stats are added."
   ]
 }
