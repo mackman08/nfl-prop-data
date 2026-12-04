@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 621,
-      "Receiving Yards": 1688,
-      "Receptions": 859,
-      "Rushing Yards": 753
+      "Passing Yards": 586,
+      "Receiving Yards": 1870,
+      "Receptions": 929,
+      "Rushing Yards": 785
     },
     "FanDuel": {
-      "Passing Yards": 26,
-      "Receiving Yards": 122,
-      "Receptions": 122,
-      "Rushing Yards": 60
+      "Passing Yards": 25,
+      "Receiving Yards": 149,
+      "Receptions": 149,
+      "Rushing Yards": 69
     }
   },
   "core_markets_present": [
@@ -77,20 +77,20 @@
     "Washington Commanders @ Tennessee Titans"
   ],
   "markets": {
-    "Alt Passing Yards": 239,
-    "Alt Receiving Yards": 1255,
-    "Alt Receptions": 772,
-    "Alt Rushing Yards": 522,
-    "Passing Yards": 647,
-    "Receiving Yards": 1810,
-    "Receptions": 981,
-    "Rush + Receiving Yards": 474,
-    "Rushing Yards": 813
+    "Alt Passing Yards": 227,
+    "Alt Receiving Yards": 1487,
+    "Alt Receptions": 901,
+    "Alt Rushing Yards": 621,
+    "Passing Yards": 611,
+    "Receiving Yards": 2019,
+    "Receptions": 1078,
+    "Rush + Receiving Yards": 504,
+    "Rushing Yards": 854
   },
   "sportsbooks": {
-    "DraftKings": 4395,
-    "FanDuel": 3118
+    "DraftKings": 4674,
+    "FanDuel": 3628
   },
-  "total_rows": 7513,
+  "total_rows": 8302,
   "validation_mode": "slate-size-agnostic"
 }
