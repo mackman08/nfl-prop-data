@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 635,
-      "Receiving Yards": 1543,
-      "Receptions": 787,
-      "Rushing Yards": 724
+      "Passing Yards": 621,
+      "Receiving Yards": 1688,
+      "Receptions": 859,
+      "Rushing Yards": 753
     },
     "FanDuel": {
       "Passing Yards": 26,
-      "Receiving Yards": 108,
-      "Receptions": 108,
-      "Rushing Yards": 58
+      "Receiving Yards": 122,
+      "Receptions": 122,
+      "Rushing Yards": 60
     }
   },
   "core_markets_present": [
@@ -26,7 +26,6 @@
     "34118062",
     "34118088",
     "34118090",
-    "34118094",
     "34118107",
     "34118116",
     "34118159",
@@ -35,7 +34,6 @@
     "34118211",
     "34118239",
     "34118275",
-    "36359276",
     "36359277",
     "36359278",
     "36359279",
@@ -67,8 +65,6 @@
     "Houston Texans @ Pittsburgh Steelers",
     "JAX Jaguars @ CHI Bears",
     "Jacksonville Jaguars @ Chicago Bears",
-    "KC Chiefs @ LA Rams",
-    "Kansas City Chiefs @ Los Angeles Rams",
     "LA Chargers @ TB Buccaneers",
     "Los Angeles Chargers @ Tampa Bay Buccaneers",
     "MIA Dolphins @ DEN Broncos",
@@ -81,20 +77,20 @@
     "Washington Commanders @ Tennessee Titans"
   ],
   "markets": {
-    "Alt Passing Yards": 228,
-    "Alt Receiving Yards": 1014,
-    "Alt Receptions": 630,
-    "Alt Rushing Yards": 454,
-    "Passing Yards": 661,
-    "Receiving Yards": 1651,
-    "Receptions": 895,
-    "Rush + Receiving Yards": 457,
-    "Rushing Yards": 782
+    "Alt Passing Yards": 239,
+    "Alt Receiving Yards": 1255,
+    "Alt Receptions": 772,
+    "Alt Rushing Yards": 522,
+    "Passing Yards": 647,
+    "Receiving Yards": 1810,
+    "Receptions": 981,
+    "Rush + Receiving Yards": 474,
+    "Rushing Yards": 813
   },
   "sportsbooks": {
-    "DraftKings": 4146,
-    "FanDuel": 2626
+    "DraftKings": 4395,
+    "FanDuel": 3118
   },
-  "total_rows": 6772,
+  "total_rows": 7513,
   "validation_mode": "slate-size-agnostic"
 }
