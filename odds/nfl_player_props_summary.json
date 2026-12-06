@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 594,
-      "Receiving Yards": 2056,
-      "Receptions": 1009,
-      "Rushing Yards": 880
+      "Passing Yards": 178,
+      "Receiving Yards": 869,
+      "Receptions": 438,
+      "Rushing Yards": 382
     },
     "FanDuel": {
-      "Passing Yards": 25,
-      "Receiving Yards": 159,
-      "Receptions": 158,
-      "Rushing Yards": 73
+      "Passing Yards": 12,
+      "Receiving Yards": 75,
+      "Receptions": 74,
+      "Rushing Yards": 33
     }
   },
   "core_markets_present": [
@@ -22,27 +22,13 @@
   "duplicates": 0,
   "event_ids": [
     "34118020",
-    "34118040",
     "34118062",
-    "34118088",
-    "34118090",
-    "34118107",
     "34118116",
-    "34118159",
     "34118161",
-    "34118171",
     "34118211",
-    "34118239",
     "34118275",
-    "36359277",
-    "36359278",
-    "36359279",
-    "36359280",
     "36359281",
-    "36359282",
     "36359283",
-    "36359284",
-    "36359285",
     "36359286",
     "36359287",
     "36359288",
@@ -52,45 +38,31 @@
     "BUF Bills @ NE Patriots",
     "Buffalo Bills @ New England Patriots",
     "CAR Panthers @ MIN Vikings",
-    "CIN Bengals @ CLE Browns",
     "Carolina Panthers @ Minnesota Vikings",
-    "Cincinnati Bengals @ Cleveland Browns",
     "DAL Cowboys @ SEA Seahawks",
-    "DET Lions @ ATL Falcons",
     "Dallas Cowboys @ Seattle Seahawks",
-    "Detroit Lions @ Atlanta Falcons",
-    "GB Packers @ NO Saints",
-    "Green Bay Packers @ New Orleans Saints",
     "HOU Texans @ PIT Steelers",
     "Houston Texans @ Pittsburgh Steelers",
-    "JAX Jaguars @ CHI Bears",
-    "Jacksonville Jaguars @ Chicago Bears",
-    "LA Chargers @ TB Buccaneers",
-    "Los Angeles Chargers @ Tampa Bay Buccaneers",
     "MIA Dolphins @ DEN Broncos",
     "Miami Dolphins @ Denver Broncos",
     "PHI Eagles @ ARI Cardinals",
-    "Philadelphia Eagles @ Arizona Cardinals",
-    "SF 49ers @ NY Giants",
-    "San Francisco 49ers @ New York Giants",
-    "WAS Commanders @ TEN Titans",
-    "Washington Commanders @ Tennessee Titans"
+    "Philadelphia Eagles @ Arizona Cardinals"
   ],
   "markets": {
-    "Alt Passing Yards": 228,
-    "Alt Receiving Yards": 1581,
-    "Alt Receptions": 959,
-    "Alt Rushing Yards": 649,
-    "Passing Yards": 619,
-    "Receiving Yards": 2215,
-    "Receptions": 1167,
-    "Rush + Receiving Yards": 545,
-    "Rushing Yards": 953
+    "Alt Passing Yards": 99,
+    "Alt Receiving Yards": 682,
+    "Alt Receptions": 413,
+    "Alt Rushing Yards": 271,
+    "Passing Yards": 190,
+    "Receiving Yards": 944,
+    "Receptions": 512,
+    "Rush + Receiving Yards": 226,
+    "Rushing Yards": 415
   },
   "sportsbooks": {
-    "DraftKings": 5084,
-    "FanDuel": 3832
+    "DraftKings": 2093,
+    "FanDuel": 1659
   },
-  "total_rows": 8916,
+  "total_rows": 3752,
   "validation_mode": "slate-size-agnostic"
 }
