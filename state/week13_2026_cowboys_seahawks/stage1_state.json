@@ -1,0 +1,3049 @@
+{
+  "stage": 1,
+  "season": 2026,
+  "week": 13,
+  "scope": "Custom — Monday, December 7 single game: Dallas Cowboys at Seattle Seahawks",
+  "historical_sample": "L10",
+  "historical_cutoff": "Completion of the final scheduled game of Week 12 (2026-11-30)",
+  "record_count": 16,
+  "state_id": "STATE-1-W13-2026-CUSTOM-DAL-SEA-L10-P7",
+  "parent_state_id": "STATE-0-W13-2026-CUSTOM-DAL-SEA-L10",
+  "methodology_version": "V7.2.9 — Price Target Core with user-authorized P7 substitution",
+  "p7_definition": "20 most recent qualifying completed regular-season games; 7th percentile using standard linear interpolation; unavailable when fewer than 20 games exist",
+  "historical_source": {
+    "path": "data/nfl_prop_model.txt",
+    "sha": "f9d54af91018c353121a77a50cefdf9651efd319"
+  },
+  "sportsbook_source": {
+    "path": "odds/nfl_player_props_latest.csv",
+    "sha": "d1aebd8b84aa0c91b584a69aeee9fceeb68f982c",
+    "sportsbook": "DraftKings",
+    "fallback_authorized": true
+  },
+  "screened_record_count": 23,
+  "records": [
+    {
+      "player": "Dak Prescott",
+      "position": "QB",
+      "team": "DAL",
+      "player_id": "00-0033077",
+      "market": {
+        "line": 257.5,
+        "over_odds": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        291,
+        325,
+        343,
+        335,
+        195,
+        212,
+        258,
+        316,
+        335,
+        276
+      ],
+      "market_hr": {
+        "hits": 8,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 181.6,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 150,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 175,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 200,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 225,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 250,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 300,
+          "hits": 5,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          150,
+          175,
+          200,
+          225,
+          250
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Sam Darnold",
+      "position": "QB",
+      "team": "SEA",
+      "player_id": "00-0034869",
+      "market": {
+        "line": 244.5,
+        "over_odds": -113,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        211,
+        188,
+        257,
+        278,
+        195,
+        168,
+        379,
+        13,
+        198,
+        147
+      ],
+      "market_hr": {
+        "hits": 3,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 134.27,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 150,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 175,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 200,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 225,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 250,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 300,
+          "hits": 1,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": [
+          150
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0038543",
+      "market": {
+        "line": 112.5,
+        "over_odds": -112,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        138,
+        171,
+        51,
+        118,
+        150,
+        134,
+        102,
+        76,
+        128,
+        155
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 57.93,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 8,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          20,
+          30,
+          40,
+          50,
+          60,
+          75,
+          100
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0038543",
+      "market": {
+        "line": 7.5,
+        "over_odds": -140,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        7,
+        8,
+        7,
+        6,
+        9,
+        12,
+        5,
+        5,
+        10,
+        9
+      ],
+      "market_hr": {
+        "hits": 5,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 5,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 5,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0036358",
+      "market": {
+        "line": 84.5,
+        "over_odds": -113,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        134,
+        132,
+        72,
+        195,
+        58,
+        74,
+        70,
+        9,
+        189,
+        112
+      ],
+      "market_hr": {
+        "hits": 5,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 20.550000000000004,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 5,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0036358",
+      "market": {
+        "line": 6.5,
+        "over_odds": -172,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        7,
+        11,
+        7,
+        10,
+        7,
+        5,
+        9,
+        2,
+        17,
+        7
+      ],
+      "market_hr": {
+        "hits": 8,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 2.66,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 4,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "George Pickens",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0037247",
+      "market": {
+        "line": 61.5,
+        "over_odds": -112,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        67,
+        102,
+        145,
+        48,
+        57,
+        73,
+        130,
+        75,
+        82,
+        40
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 29.65,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 3,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "George Pickens",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0037247",
+      "market": {
+        "line": 4.5,
+        "over_odds": -174,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        5,
+        7,
+        11,
+        2,
+        4,
+        6,
+        9,
+        2,
+        7,
+        6
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 2,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 6,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 2,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          2,
+          3,
+          4
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "A.J. Barner",
+      "position": "TE",
+      "team": "SEA",
+      "player_id": "00-0039793",
+      "market": {
+        "line": 2.5,
+        "over_odds": -179,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        4,
+        3,
+        2,
+        2,
+        4,
+        3,
+        3,
+        1,
+        5,
+        1
+      ],
+      "market_hr": {
+        "hits": 6,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 1,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 6,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          2
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Ryan Flournoy",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0039410",
+      "market": {
+        "line": 24.5,
+        "over_odds": -112,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        11,
+        71,
+        53,
+        38,
+        70,
+        40,
+        90,
+        37,
+        22,
+        23
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 3.6500000000000004,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          20
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Ryan Flournoy",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0039410",
+      "market": {
+        "line": 2.5,
+        "over_odds": -104,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        1,
+        6,
+        2,
+        3,
+        4,
+        7,
+        3,
+        4,
+        2,
+        5
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 1,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          2
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Javonte Williams",
+      "position": "RB",
+      "team": "DAL",
+      "player_id": "00-0036997",
+      "market": {
+        "line": 58.5,
+        "over_odds": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        101,
+        67,
+        63,
+        101,
+        56,
+        155,
+        41,
+        45,
+        62,
+        98
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 36.31,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 3,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Tory Horton",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0040648",
+      "market": {
+        "line": 3.5,
+        "over_odds": -110,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        22,
+        26,
+        0,
+        13,
+        6,
+        48,
+        48,
+        0,
+        0,
+        39
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": null,
+        "games": 14,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": []
+      },
+      "historical_games_available": 14
+    },
+    {
+      "player": "Brevyn Spann-Ford",
+      "position": "TE",
+      "team": "DAL",
+      "player_id": "00-0039530",
+      "market": {
+        "line": 13.5,
+        "over_odds": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        15,
+        5,
+        26,
+        20,
+        31,
+        11,
+        35,
+        0,
+        0,
+        19
+      ],
+      "market_hr": {
+        "hits": 6,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 0,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "player_id": "00-0039165",
+      "market": {
+        "line": 78.5,
+        "over_odds": -112,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        58,
+        94,
+        77,
+        23,
+        74,
+        110,
+        32,
+        31,
+        46,
+        52
+      ],
+      "market_hr": {
+        "hits": 2,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 23.33,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 6,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": [
+          20,
+          30
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Emanuel Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "player_id": "00-0038797",
+      "market": {
+        "line": 19.5,
+        "over_odds": -110,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        100,
+        52,
+        61,
+        81,
+        14,
+        92,
+        3,
+        44,
+        16,
+        82
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 3,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 6,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    }
+  ],
+  "all_screened_records": [
+    {
+      "player": "Dak Prescott",
+      "position": "QB",
+      "team": "DAL",
+      "player_id": "00-0033077",
+      "market": {
+        "line": 257.5,
+        "over_odds": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        291,
+        325,
+        343,
+        335,
+        195,
+        212,
+        258,
+        316,
+        335,
+        276
+      ],
+      "market_hr": {
+        "hits": 8,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 181.6,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 150,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 175,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 200,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 225,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 250,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 300,
+          "hits": 5,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          150,
+          175,
+          200,
+          225,
+          250
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Sam Darnold",
+      "position": "QB",
+      "team": "SEA",
+      "player_id": "00-0034869",
+      "market": {
+        "line": 244.5,
+        "over_odds": -113,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        211,
+        188,
+        257,
+        278,
+        195,
+        168,
+        379,
+        13,
+        198,
+        147
+      ],
+      "market_hr": {
+        "hits": 3,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 134.27,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 150,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 175,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 200,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 225,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 250,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 300,
+          "hits": 1,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": [
+          150
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0038543",
+      "market": {
+        "line": 112.5,
+        "over_odds": -112,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        138,
+        171,
+        51,
+        118,
+        150,
+        134,
+        102,
+        76,
+        128,
+        155
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 57.93,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 8,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          20,
+          30,
+          40,
+          50,
+          60,
+          75,
+          100
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0038543",
+      "market": {
+        "line": 7.5,
+        "over_odds": -140,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        7,
+        8,
+        7,
+        6,
+        9,
+        12,
+        5,
+        5,
+        10,
+        9
+      ],
+      "market_hr": {
+        "hits": 5,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 5,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 5,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0036358",
+      "market": {
+        "line": 84.5,
+        "over_odds": -113,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        134,
+        132,
+        72,
+        195,
+        58,
+        74,
+        70,
+        9,
+        189,
+        112
+      ],
+      "market_hr": {
+        "hits": 5,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 20.550000000000004,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 5,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": [
+          20,
+          30,
+          40,
+          50,
+          60
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "CeeDee Lamb",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0036358",
+      "market": {
+        "line": 6.5,
+        "over_odds": -172,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        7,
+        11,
+        7,
+        10,
+        7,
+        5,
+        9,
+        2,
+        17,
+        7
+      ],
+      "market_hr": {
+        "hits": 8,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 2.66,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 4,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "George Pickens",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0037247",
+      "market": {
+        "line": 61.5,
+        "over_odds": -112,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        67,
+        102,
+        145,
+        48,
+        57,
+        73,
+        130,
+        75,
+        82,
+        40
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 29.65,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 3,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "George Pickens",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0037247",
+      "market": {
+        "line": 4.5,
+        "over_odds": -174,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        5,
+        7,
+        11,
+        2,
+        4,
+        6,
+        9,
+        2,
+        7,
+        6
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 2,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 6,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 2,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          2,
+          3,
+          4
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Cooper Kupp",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0033908",
+      "market": {
+        "line": 25.5,
+        "over_odds": -115,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        38,
+        34,
+        32,
+        7,
+        20,
+        50,
+        15,
+        13,
+        46,
+        20
+      ],
+      "market_hr": {
+        "hits": 5,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 8.98,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": false,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Cooper Kupp",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0033908",
+      "market": {
+        "line": 2.5,
+        "over_odds": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        4,
+        1,
+        3,
+        1,
+        2,
+        5,
+        2,
+        1,
+        4,
+        2
+      ],
+      "market_hr": {
+        "hits": 4,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 1,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": false,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Rashid Shaheed",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0037545",
+      "market": {
+        "line": 23.5,
+        "over_odds": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        0,
+        8,
+        1,
+        66,
+        23,
+        20,
+        14,
+        35,
+        4,
+        2
+      ],
+      "market_hr": {
+        "hits": 2,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 0,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": false,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Rashid Shaheed",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0037545",
+      "market": {
+        "line": 1.5,
+        "over_odds": -223,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        0,
+        1,
+        2,
+        5,
+        2,
+        1,
+        2,
+        3,
+        1,
+        1
+      ],
+      "market_hr": {
+        "hits": 5,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 0,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": false,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "A.J. Barner",
+      "position": "TE",
+      "team": "SEA",
+      "player_id": "00-0039793",
+      "market": {
+        "line": 25.5,
+        "over_odds": -109,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        16,
+        19,
+        7,
+        23,
+        42,
+        16,
+        20,
+        12,
+        69,
+        8
+      ],
+      "market_hr": {
+        "hits": 2,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 7.33,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": false,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "A.J. Barner",
+      "position": "TE",
+      "team": "SEA",
+      "player_id": "00-0039793",
+      "market": {
+        "line": 2.5,
+        "over_odds": -179,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        4,
+        3,
+        2,
+        2,
+        4,
+        3,
+        3,
+        1,
+        5,
+        1
+      ],
+      "market_hr": {
+        "hits": 6,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 1,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 6,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          2
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Ryan Flournoy",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0039410",
+      "market": {
+        "line": 24.5,
+        "over_odds": -112,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        11,
+        71,
+        53,
+        38,
+        70,
+        40,
+        90,
+        37,
+        22,
+        23
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 3.6500000000000004,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          20
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Ryan Flournoy",
+      "position": "WR",
+      "team": "DAL",
+      "player_id": "00-0039410",
+      "market": {
+        "line": 2.5,
+        "over_odds": -104,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        1,
+        6,
+        2,
+        3,
+        4,
+        7,
+        3,
+        4,
+        2,
+        5
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 1,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          2
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Javonte Williams",
+      "position": "RB",
+      "team": "DAL",
+      "player_id": "00-0036997",
+      "market": {
+        "line": 58.5,
+        "over_odds": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        101,
+        67,
+        63,
+        101,
+        56,
+        155,
+        41,
+        45,
+        62,
+        98
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 36.31,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 8,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 3,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": [
+          20,
+          30,
+          40,
+          50
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Tory Horton",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0040648",
+      "market": {
+        "line": 3.5,
+        "over_odds": -110,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        22,
+        26,
+        0,
+        13,
+        6,
+        48,
+        48,
+        0,
+        0,
+        39
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": null,
+        "games": 14,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": []
+      },
+      "historical_games_available": 14
+    },
+    {
+      "player": "Tory Horton",
+      "position": "WR",
+      "team": "SEA",
+      "player_id": "00-0040648",
+      "market": {
+        "line": 1.5,
+        "over_odds": 265,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        2,
+        3,
+        0,
+        1,
+        1,
+        3,
+        4,
+        0,
+        0,
+        3
+      ],
+      "market_hr": {
+        "hits": 5,
+        "denominator": 10
+      },
+      "p7": {
+        "value": null,
+        "games": 14,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 1,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": false,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": []
+      },
+      "historical_games_available": 14
+    },
+    {
+      "player": "Brevyn Spann-Ford",
+      "position": "TE",
+      "team": "DAL",
+      "player_id": "00-0039530",
+      "market": {
+        "line": 13.5,
+        "over_odds": -111,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        15,
+        5,
+        26,
+        20,
+        31,
+        11,
+        35,
+        0,
+        0,
+        19
+      ],
+      "market_hr": {
+        "hits": 6,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 0,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Brevyn Spann-Ford",
+      "position": "TE",
+      "team": "DAL",
+      "player_id": "00-0039530",
+      "market": {
+        "line": 1.5,
+        "over_odds": -186,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        1,
+        2,
+        1,
+        2,
+        4,
+        2,
+        4,
+        0,
+        0,
+        1
+      ],
+      "market_hr": {
+        "hits": 5,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 0,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 3,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 4,
+          "hits": 2,
+          "denominator": 10
+        },
+        {
+          "threshold": 5,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 6,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "denominator": 10
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "denominator": 10
+        }
+      ],
+      "qualifies": false,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "player_id": "00-0039165",
+      "market": {
+        "line": 78.5,
+        "over_odds": -112,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        58,
+        94,
+        77,
+        23,
+        74,
+        110,
+        32,
+        31,
+        46,
+        52
+      ],
+      "market_hr": {
+        "hits": 2,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 23.33,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 9,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 6,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 3,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": false,
+        "ladder_80": [
+          20,
+          30
+        ]
+      },
+      "historical_games_available": 20
+    },
+    {
+      "player": "Emanuel Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "player_id": "00-0038797",
+      "market": {
+        "line": 19.5,
+        "over_odds": -110,
+        "sportsbook": "DraftKings"
+      },
+      "l10_observations": [
+        100,
+        52,
+        61,
+        81,
+        14,
+        92,
+        3,
+        44,
+        16,
+        82
+      ],
+      "market_hr": {
+        "hits": 7,
+        "denominator": 10
+      },
+      "p7": {
+        "value": 3,
+        "games": 20,
+        "method": "20-game 7th percentile; standard linear interpolation"
+      },
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 30,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 40,
+          "hits": 7,
+          "denominator": 10
+        },
+        {
+          "threshold": 50,
+          "hits": 6,
+          "denominator": 10
+        },
+        {
+          "threshold": 60,
+          "hits": 5,
+          "denominator": 10
+        },
+        {
+          "threshold": 75,
+          "hits": 4,
+          "denominator": 10
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "denominator": 10
+        }
+      ],
+      "qualifies": true,
+      "qualification_basis": {
+        "market_hr": true,
+        "ladder_80": []
+      },
+      "historical_games_available": 20
+    }
+  ]
+}
