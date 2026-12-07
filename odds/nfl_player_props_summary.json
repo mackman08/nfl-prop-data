@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 178,
-      "Receiving Yards": 869,
-      "Receptions": 438,
-      "Rushing Yards": 382
+      "Passing Yards": 53,
+      "Receiving Yards": 149,
+      "Receptions": 76,
+      "Rushing Yards": 60
     },
     "FanDuel": {
-      "Passing Yards": 12,
-      "Receiving Yards": 75,
-      "Receptions": 74,
-      "Rushing Yards": 33
+      "Passing Yards": 5,
+      "Receiving Yards": 21,
+      "Receptions": 21,
+      "Rushing Yards": 12
     }
   },
   "core_markets_present": [
@@ -22,47 +22,31 @@
   "duplicates": 0,
   "event_ids": [
     "34118020",
-    "34118062",
-    "34118116",
-    "34118161",
-    "34118211",
-    "34118275",
-    "36359281",
-    "36359283",
-    "36359286",
-    "36359287",
     "36359288",
-    "36359289"
+    "36359289",
+    "36387059"
   ],
   "games": [
-    "BUF Bills @ NE Patriots",
-    "Buffalo Bills @ New England Patriots",
-    "CAR Panthers @ MIN Vikings",
-    "Carolina Panthers @ Minnesota Vikings",
     "DAL Cowboys @ SEA Seahawks",
     "Dallas Cowboys @ Seattle Seahawks",
-    "HOU Texans @ PIT Steelers",
     "Houston Texans @ Pittsburgh Steelers",
-    "MIA Dolphins @ DEN Broncos",
-    "Miami Dolphins @ Denver Broncos",
-    "PHI Eagles @ ARI Cardinals",
-    "Philadelphia Eagles @ Arizona Cardinals"
+    "Minnesota Vikings @ New England Patriots"
   ],
   "markets": {
-    "Alt Passing Yards": 99,
-    "Alt Receiving Yards": 682,
-    "Alt Receptions": 413,
-    "Alt Rushing Yards": 271,
-    "Passing Yards": 190,
-    "Receiving Yards": 944,
-    "Receptions": 512,
-    "Rush + Receiving Yards": 226,
-    "Rushing Yards": 415
+    "Alt Passing Yards": 42,
+    "Alt Receiving Yards": 234,
+    "Alt Receptions": 147,
+    "Alt Rushing Yards": 97,
+    "Passing Yards": 58,
+    "Receiving Yards": 170,
+    "Receptions": 97,
+    "Rush + Receiving Yards": 33,
+    "Rushing Yards": 72
   },
   "sportsbooks": {
-    "DraftKings": 2093,
-    "FanDuel": 1659
+    "DraftKings": 371,
+    "FanDuel": 579
   },
-  "total_rows": 3752,
+  "total_rows": 950,
   "validation_mode": "slate-size-agnostic"
 }
