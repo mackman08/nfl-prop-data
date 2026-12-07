@@ -1,0 +1,20 @@
+{
+  "stage": 0,
+  "season": 2026,
+  "week": 13,
+  "scope": "Custom — Monday, December 7 single game: Dallas Cowboys at Seattle Seahawks",
+  "historical_sample": "L10",
+  "historical_cutoff": "Completion of the final scheduled game of Week 12 (2026-11-30)",
+  "record_count": 0,
+  "state_id": "STATE-0-W13-2026-CUSTOM-DAL-SEA-L10",
+  "parent_state_id": null,
+  "records": [],
+  "analysis_scope_label": "NFL Week 13, 2026 Regular Season — Custom: Monday single game (Dallas Cowboys at Seattle Seahawks)",
+  "game_date": "2026-12-07",
+  "games": [
+    "Dallas Cowboys at Seattle Seahawks"
+  ],
+  "historical_data_source": "mackman08/nfl-prop-data — data/nfl_prop_model.txt",
+  "current_sportsbook_source": "odds/nfl_player_props_latest.csv — FanDuel primary; DraftKings fallback only when specified",
+  "methodology_version": "V7.2.9 — Price Target Core"
+}
