@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 53,
-      "Receiving Yards": 149,
-      "Receptions": 76,
-      "Rushing Yards": 60
+      "Passing Yards": 99,
+      "Receiving Yards": 271,
+      "Receptions": 138,
+      "Rushing Yards": 123
     },
     "FanDuel": {
-      "Passing Yards": 5,
-      "Receiving Yards": 21,
-      "Receptions": 21,
-      "Rushing Yards": 12
+      "Passing Yards": 8,
+      "Receiving Yards": 35,
+      "Receptions": 35,
+      "Rushing Yards": 21
     }
   },
   "core_markets_present": [
@@ -21,32 +21,36 @@
   ],
   "duplicates": 0,
   "event_ids": [
-    "34118020",
-    "36359288",
+    "34118051",
+    "34118225",
     "36359289",
-    "36387059"
+    "36387056",
+    "36387059",
+    "36387065"
   ],
   "games": [
-    "DAL Cowboys @ SEA Seahawks",
     "Dallas Cowboys @ Seattle Seahawks",
-    "Houston Texans @ Pittsburgh Steelers",
+    "Kansas City Chiefs @ Cincinnati Bengals",
+    "LA Rams @ SF 49ers",
+    "Los Angeles Rams @ San Francisco 49ers",
+    "MIN Vikings @ NE Patriots",
     "Minnesota Vikings @ New England Patriots"
   ],
   "markets": {
-    "Alt Passing Yards": 42,
-    "Alt Receiving Yards": 234,
-    "Alt Receptions": 147,
-    "Alt Rushing Yards": 97,
-    "Passing Yards": 58,
-    "Receiving Yards": 170,
-    "Receptions": 97,
-    "Rush + Receiving Yards": 33,
-    "Rushing Yards": 72
+    "Alt Passing Yards": 64,
+    "Alt Receiving Yards": 351,
+    "Alt Receptions": 217,
+    "Alt Rushing Yards": 162,
+    "Passing Yards": 107,
+    "Receiving Yards": 306,
+    "Receptions": 173,
+    "Rush + Receiving Yards": 57,
+    "Rushing Yards": 144
   },
   "sportsbooks": {
-    "DraftKings": 371,
-    "FanDuel": 579
+    "DraftKings": 688,
+    "FanDuel": 893
   },
-  "total_rows": 950,
+  "total_rows": 1581,
   "validation_mode": "slate-size-agnostic"
 }
