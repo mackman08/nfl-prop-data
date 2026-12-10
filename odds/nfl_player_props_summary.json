@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 362,
-      "Receiving Yards": 706,
-      "Receptions": 376,
-      "Rushing Yards": 339
+      "Passing Yards": 735,
+      "Receiving Yards": 2011,
+      "Receptions": 1017,
+      "Rushing Yards": 832
     },
     "FanDuel": {
-      "Passing Yards": 14,
-      "Receiving Yards": 56,
-      "Receptions": 56,
-      "Rushing Yards": 27
+      "Passing Yards": 29,
+      "Receiving Yards": 150,
+      "Receptions": 148,
+      "Rushing Yards": 67
     }
   },
   "core_markets_present": [
@@ -21,52 +21,84 @@
   ],
   "duplicates": 0,
   "event_ids": [
+    "34118021",
+    "34118025",
     "34118051",
+    "34118058",
+    "34118087",
     "34118103",
     "34118149",
+    "34118172",
     "34118188",
+    "34118193",
+    "34118197",
     "34118224",
     "34118225",
+    "34118236",
     "34118251",
+    "36387053",
+    "36387054",
     "36387055",
     "36387056",
+    "36387057",
     "36387058",
     "36387059",
+    "36387060",
+    "36387061",
+    "36387062",
+    "36387063",
+    "36387064",
     "36387065",
     "36387066",
     "36387067"
   ],
   "games": [
     "ATL Falcons @ CLE Browns",
+    "Atlanta Falcons @ Cleveland Browns",
     "BUF Bills @ GB Packers",
     "Buffalo Bills @ Green Bay Packers",
+    "CHI Bears @ MIA Dolphins",
+    "Chicago Bears @ Miami Dolphins",
+    "DEN Broncos @ NY Jets",
+    "Denver Broncos @ New York Jets",
+    "HOU Texans @ WAS Commanders",
+    "Houston Texans @ Washington Commanders",
+    "IND Colts @ PHI Eagles",
+    "Indianapolis Colts @ Philadelphia Eagles",
     "KC Chiefs @ CIN Bengals",
     "Kansas City Chiefs @ Cincinnati Bengals",
+    "LA Chargers @ LV Raiders",
     "LA Rams @ SF 49ers",
+    "Los Angeles Chargers @ Las Vegas Raiders",
     "Los Angeles Rams @ San Francisco 49ers",
     "MIN Vikings @ NE Patriots",
     "Minnesota Vikings @ New England Patriots",
+    "NO Saints @ CAR Panthers",
+    "NY Giants @ SEA Seahawks",
+    "New Orleans Saints @ Carolina Panthers",
     "New York Giants @ Seattle Seahawks",
     "PIT Steelers @ JAX Jaguars",
     "Pittsburgh Steelers @ Jacksonville Jaguars",
+    "TB Buccaneers @ BAL Ravens",
     "TEN Titans @ DET Lions",
+    "Tampa Bay Buccaneers @ Baltimore Ravens",
     "Tennessee Titans @ Detroit Lions"
   ],
   "markets": {
-    "Alt Passing Yards": 130,
-    "Alt Receiving Yards": 588,
-    "Alt Receptions": 362,
-    "Alt Rushing Yards": 246,
-    "Passing Yards": 376,
-    "Receiving Yards": 762,
-    "Receptions": 432,
-    "Rush + Receiving Yards": 193,
-    "Rushing Yards": 366
+    "Alt Passing Yards": 280,
+    "Alt Receiving Yards": 1532,
+    "Alt Receptions": 916,
+    "Alt Rushing Yards": 603,
+    "Passing Yards": 764,
+    "Receiving Yards": 2161,
+    "Receptions": 1165,
+    "Rush + Receiving Yards": 517,
+    "Rushing Yards": 899
   },
   "sportsbooks": {
-    "DraftKings": 1976,
-    "FanDuel": 1479
+    "DraftKings": 5112,
+    "FanDuel": 3725
   },
-  "total_rows": 3455,
+  "total_rows": 8837,
   "validation_mode": "slate-size-agnostic"
 }
