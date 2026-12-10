@@ -22,5 +22,6 @@
   ],
   "historical_data_source": "mackman08/nfl-prop-data:data/nfl_prop_model.txt",
   "current_sportsbook_source": "odds/nfl_player_props_latest.csv; FanDuel primary, DraftKings fallback only when specified",
-  "methodology": "NFL Weekly Player-Prop Analysis V7.2.9"
+  "methodology": "NFL Weekly Player-Prop Analysis V7.2.9",
+  "records": []
 }
