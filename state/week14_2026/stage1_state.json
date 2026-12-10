@@ -145,7 +145,8 @@
           "hits": 3,
           "hr": "3/10"
         }
-      ]
+      ],
+      "market_name": "Passing Yards"
     },
     {
       "player": "Justin Jefferson",
@@ -279,7 +280,8 @@
           "hits": 1,
           "hr": "1/10"
         }
-      ]
+      ],
+      "market_name": "Receiving Yards"
     },
     {
       "player": "Justin Jefferson",
@@ -413,7 +415,8 @@
           "hits": 3,
           "hr": "3/10"
         }
-      ]
+      ],
+      "market_name": "Receptions"
     },
     {
       "player": "T.J. Hockenson",
@@ -547,7 +550,8 @@
           "hits": 1,
           "hr": "1/10"
         }
-      ]
+      ],
+      "market_name": "Receiving Yards"
     },
     {
       "player": "T.J. Hockenson",
@@ -681,7 +685,8 @@
           "hits": 1,
           "hr": "1/10"
         }
-      ]
+      ],
+      "market_name": "Receptions"
     },
     {
       "player": "Mack Hollins",
@@ -815,7 +820,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receiving Yards"
     },
     {
       "player": "Mack Hollins",
@@ -949,7 +955,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receptions"
     },
     {
       "player": "Demario Douglas",
@@ -1083,7 +1090,8 @@
           "hits": 1,
           "hr": "1/10"
         }
-      ]
+      ],
+      "market_name": "Receiving Yards"
     },
     {
       "player": "Demario Douglas",
@@ -1217,7 +1225,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receptions"
     },
     {
       "player": "Hunter Henry",
@@ -1351,7 +1360,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receiving Yards"
     },
     {
       "player": "Hunter Henry",
@@ -1485,7 +1495,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receptions"
     },
     {
       "player": "Romeo Doubs",
@@ -1619,7 +1630,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receiving Yards"
     },
     {
       "player": "Romeo Doubs",
@@ -1753,7 +1765,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receptions"
     },
     {
       "player": "Eli Raridon",
@@ -1887,7 +1900,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receiving Yards"
     },
     {
       "player": "Rhamondre Stevenson",
@@ -2021,7 +2035,8 @@
           "hits": 1,
           "hr": "1/10"
         }
-      ]
+      ],
+      "market_name": "Rushing Yards"
     },
     {
       "player": "Rhamondre Stevenson",
@@ -2155,7 +2170,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receptions"
     },
     {
       "player": "Aaron Jones",
@@ -2289,7 +2305,8 @@
           "hits": 1,
           "hr": "1/10"
         }
-      ]
+      ],
+      "market_name": "Rushing Yards"
     },
     {
       "player": "Aaron Jones",
@@ -2423,7 +2440,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Receptions"
     },
     {
       "player": "Jordan Mason",
@@ -2557,7 +2575,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Rushing Yards"
     },
     {
       "player": "Corey Kiner",
@@ -2691,7 +2710,8 @@
           "hits": 0,
           "hr": "0/10"
         }
-      ]
+      ],
+      "market_name": "Rushing Yards"
     }
   ],
   "screened_players": [
