@@ -1,0 +1,26 @@
+{
+  "stage": 0,
+  "season": 2026,
+  "week": 14,
+  "scope": "Thursday only",
+  "historical_sample": "L10",
+  "historical_sample_n": 10,
+  "historical_cutoff": "2026-12-07T23:59:59-05:00",
+  "historical_cutoff_rule": "Completion of the final scheduled game of Week 13",
+  "record_count": 0,
+  "state_id": "STATE-0-W14-2026-THU-L10-20261210",
+  "parent_state_id": null,
+  "games_in_scope": [
+    {
+      "away": "Minnesota Vikings",
+      "away_abbr": "MIN",
+      "home": "New England Patriots",
+      "home_abbr": "NE",
+      "date": "2026-12-10",
+      "kickoff": "8:15 PM ET"
+    }
+  ],
+  "historical_data_source": "mackman08/nfl-prop-data:data/nfl_prop_model.txt",
+  "current_sportsbook_source": "odds/nfl_player_props_latest.csv; FanDuel primary, DraftKings fallback only when specified",
+  "methodology": "NFL Weekly Player-Prop Analysis V7.2.9"
+}
