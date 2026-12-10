@@ -1,0 +1,2782 @@
+{
+  "stage": 1,
+  "season": 2026,
+  "week": 14,
+  "scope": "Thursday only",
+  "historical_sample": "L10",
+  "historical_sample_n": 10,
+  "historical_cutoff": "2026-12-07T23:59:59-05:00",
+  "record_count": 20,
+  "state_id": "STATE-1-W14-2026-THU-L10-P7-DK-20261210",
+  "parent_state_id": "STATE-0-W14-2026-THU-L10-20261210",
+  "source_snapshot": {
+    "historical_file": "data/nfl_prop_model.txt",
+    "historical_sha": "d10a2757ede3ada25f0d35e76614501db2024242",
+    "sportsbook_file": "odds/nfl_player_props_latest.csv",
+    "sportsbook_sha": "ad075cb9e95762d208cb81780f65ff1ef5d9f989",
+    "sportsbook": "DraftKings fallback authorized by user"
+  },
+  "percentile_method": "P7 (7th percentile), linear interpolation, calculated on up to 20 most recent qualifying games; requires 20 games",
+  "records": [
+    {
+      "player": "Kirk Cousins",
+      "player_id": "00-0029604",
+      "position": "QB",
+      "team": "MIN",
+      "market": {
+        "line": 237.5,
+        "over_price": -111,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "team": "MIN",
+          "opponent_team": "CAR",
+          "value": 382
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "team": "MIN",
+          "opponent_team": "ATL",
+          "value": 186
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "team": "MIN",
+          "opponent_team": "SF",
+          "value": 235
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_MIN_GB",
+          "team": "MIN",
+          "opponent_team": "GB",
+          "value": 207
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_LV_SF",
+          "team": "LV",
+          "opponent_team": "SF",
+          "value": 216
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_LV_NYJ",
+          "team": "LV",
+          "opponent_team": "NYJ",
+          "value": 247
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_LA_LV",
+          "team": "LV",
+          "opponent_team": "LA",
+          "value": 295
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_BUF_LV",
+          "team": "LV",
+          "opponent_team": "BUF",
+          "value": 313
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "LV",
+          "opponent_team": "NE",
+          "value": 243
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_KC_LV",
+          "team": "LV",
+          "opponent_team": "KC",
+          "value": 365
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": 160.66,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 150,
+          "hits": 10,
+          "hr": "10/10"
+        },
+        {
+          "threshold": 175,
+          "hits": 10,
+          "hr": "10/10"
+        },
+        {
+          "threshold": 200,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 225,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 250,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 300,
+          "hits": 3,
+          "hr": "3/10"
+        }
+      ]
+    },
+    {
+      "player": "Justin Jefferson",
+      "player_id": "00-0036322",
+      "position": "WR",
+      "team": "MIN",
+      "market": {
+        "line": 87.5,
+        "over_price": -113,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "team": "MIN",
+          "opponent_team": "CAR",
+          "value": 219
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "team": "MIN",
+          "opponent_team": "ATL",
+          "value": 74
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "team": "MIN",
+          "opponent_team": "SF",
+          "value": 86
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_MIN_GB",
+          "team": "MIN",
+          "opponent_team": "GB",
+          "value": 74
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_BUF_MIN",
+          "team": "MIN",
+          "opponent_team": "BUF",
+          "value": 58
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_MIN_DET",
+          "team": "MIN",
+          "opponent_team": "DET",
+          "value": 33
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_IND_MIN",
+          "team": "MIN",
+          "opponent_team": "IND",
+          "value": 44
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_MIN_NO",
+          "team": "MIN",
+          "opponent_team": "NO",
+          "value": 79
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_MIN_TB",
+          "team": "MIN",
+          "opponent_team": "TB",
+          "value": 32
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_MIN_CHI",
+          "team": "MIN",
+          "opponent_team": "CHI",
+          "value": 55
+        }
+      ],
+      "market_hr": "1/10",
+      "p7_20_game": 14.63,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 10,
+          "hr": "10/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 10,
+          "hr": "10/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "hr": "1/10"
+        }
+      ]
+    },
+    {
+      "player": "Justin Jefferson",
+      "player_id": "00-0036322",
+      "position": "WR",
+      "team": "MIN",
+      "market": {
+        "line": 6.5,
+        "over_price": -161,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "team": "MIN",
+          "opponent_team": "CAR",
+          "value": 13
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "team": "MIN",
+          "opponent_team": "ATL",
+          "value": 8
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "team": "MIN",
+          "opponent_team": "SF",
+          "value": 7
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_MIN_GB",
+          "team": "MIN",
+          "opponent_team": "GB",
+          "value": 9
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_BUF_MIN",
+          "team": "MIN",
+          "opponent_team": "BUF",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_MIN_DET",
+          "team": "MIN",
+          "opponent_team": "DET",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_IND_MIN",
+          "team": "MIN",
+          "opponent_team": "IND",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_MIN_NO",
+          "team": "MIN",
+          "opponent_team": "NO",
+          "value": 6
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_MIN_TB",
+          "team": "MIN",
+          "opponent_team": "TB",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_MIN_CHI",
+          "team": "MIN",
+          "opponent_team": "CHI",
+          "value": 3
+        }
+      ],
+      "market_hr": "4/10",
+      "p7_20_game": 2,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 10,
+          "hr": "10/10"
+        },
+        {
+          "threshold": 3,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 4,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 5,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 6,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 7,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 8,
+          "hits": 3,
+          "hr": "3/10"
+        }
+      ]
+    },
+    {
+      "player": "T.J. Hockenson",
+      "player_id": "00-0035229",
+      "position": "TE",
+      "team": "MIN",
+      "market": {
+        "line": 44.5,
+        "over_price": -110,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "team": "MIN",
+          "opponent_team": "CAR",
+          "value": 68
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "team": "MIN",
+          "opponent_team": "ATL",
+          "value": 73
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "team": "MIN",
+          "opponent_team": "SF",
+          "value": 55
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_BUF_MIN",
+          "team": "MIN",
+          "opponent_team": "BUF",
+          "value": 33
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_MIN_DET",
+          "team": "MIN",
+          "opponent_team": "DET",
+          "value": 58
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_IND_MIN",
+          "team": "MIN",
+          "opponent_team": "IND",
+          "value": 35
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_MIN_NO",
+          "team": "MIN",
+          "opponent_team": "NO",
+          "value": 7
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_MIA_MIN",
+          "team": "MIN",
+          "opponent_team": "MIA",
+          "value": 119
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_MIN_TB",
+          "team": "MIN",
+          "opponent_team": "TB",
+          "value": 11
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_MIN_CHI",
+          "team": "MIN",
+          "opponent_team": "CHI",
+          "value": 29
+        }
+      ],
+      "market_hr": "5/10",
+      "p7_20_game": 7.33,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "hr": "1/10"
+        }
+      ]
+    },
+    {
+      "player": "T.J. Hockenson",
+      "player_id": "00-0035229",
+      "position": "TE",
+      "team": "MIN",
+      "market": {
+        "line": 3.5,
+        "over_price": -218,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "team": "MIN",
+          "opponent_team": "CAR",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "team": "MIN",
+          "opponent_team": "ATL",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "team": "MIN",
+          "opponent_team": "SF",
+          "value": 6
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_BUF_MIN",
+          "team": "MIN",
+          "opponent_team": "BUF",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_MIN_DET",
+          "team": "MIN",
+          "opponent_team": "DET",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_IND_MIN",
+          "team": "MIN",
+          "opponent_team": "IND",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_MIN_NO",
+          "team": "MIN",
+          "opponent_team": "NO",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_MIA_MIN",
+          "team": "MIN",
+          "opponent_team": "MIA",
+          "value": 13
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_MIN_TB",
+          "team": "MIN",
+          "opponent_team": "TB",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_MIN_CHI",
+          "team": "MIN",
+          "opponent_team": "CHI",
+          "value": 3
+        }
+      ],
+      "market_hr": "7/10",
+      "p7_20_game": 1.33,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 3,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 4,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 5,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 6,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 7,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 8,
+          "hits": 1,
+          "hr": "1/10"
+        }
+      ]
+    },
+    {
+      "player": "Mack Hollins",
+      "player_id": "00-0033555",
+      "position": "WR",
+      "team": "NE",
+      "market": {
+        "line": 31.5,
+        "over_price": -111,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 42
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 32
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 48
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 36
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 53
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 87
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_PIT_NE",
+          "team": "NE",
+          "opponent_team": "PIT",
+          "value": 18
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "game_id": "2026_01_NE_SEA",
+          "team": "NE",
+          "opponent_team": "SEA",
+          "value": 51
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "game_id": "2025_16_NE_BAL",
+          "team": "NE",
+          "opponent_team": "BAL",
+          "value": 69
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "game_id": "2025_15_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 41
+        }
+      ],
+      "market_hr": "9/10",
+      "p7_20_game": 11.97,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Mack Hollins",
+      "player_id": "00-0033555",
+      "position": "WR",
+      "team": "NE",
+      "market": {
+        "line": 2.5,
+        "over_price": -195,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 6
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_PIT_NE",
+          "team": "NE",
+          "opponent_team": "PIT",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "game_id": "2026_01_NE_SEA",
+          "team": "NE",
+          "opponent_team": "SEA",
+          "value": 4
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "game_id": "2025_16_NE_BAL",
+          "team": "NE",
+          "opponent_team": "BAL",
+          "value": 7
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "game_id": "2025_15_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 4
+        }
+      ],
+      "market_hr": "9/10",
+      "p7_20_game": 2,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 10,
+          "hr": "10/10"
+        },
+        {
+          "threshold": 3,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 4,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 5,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 6,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 7,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Demario Douglas",
+      "player_id": "00-0038621",
+      "position": "WR",
+      "team": "NE",
+      "market": {
+        "line": 28.5,
+        "over_price": -112,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 76
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 18
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 102
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_NE_MIA",
+          "team": "NE",
+          "opponent_team": "MIA",
+          "value": 76
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_NE_CHI",
+          "team": "NE",
+          "opponent_team": "CHI",
+          "value": 23
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 86
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 65
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 15
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 38
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": 4.66,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "hr": "1/10"
+        }
+      ]
+    },
+    {
+      "player": "Demario Douglas",
+      "player_id": "00-0038621",
+      "position": "WR",
+      "team": "NE",
+      "market": {
+        "line": 2.5,
+        "over_price": -171,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_NE_MIA",
+          "team": "NE",
+          "opponent_team": "MIA",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_NE_CHI",
+          "team": "NE",
+          "opponent_team": "CHI",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 7
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 1
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": 1,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 3,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 4,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 5,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 6,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 7,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Hunter Henry",
+      "player_id": "00-0033090",
+      "position": "TE",
+      "team": "NE",
+      "market": {
+        "line": 24.5,
+        "over_price": -110,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 33
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 38
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 22
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 35
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_NE_MIA",
+          "team": "NE",
+          "opponent_team": "MIA",
+          "value": 30
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_NE_CHI",
+          "team": "NE",
+          "opponent_team": "CHI",
+          "value": 71
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 48
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 44
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 62
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 5
+        }
+      ],
+      "market_hr": "8/10",
+      "p7_20_game": 11.97,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Hunter Henry",
+      "player_id": "00-0033090",
+      "position": "TE",
+      "team": "NE",
+      "market": {
+        "line": 2.5,
+        "over_price": -168,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_NE_MIA",
+          "team": "NE",
+          "opponent_team": "MIA",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_NE_CHI",
+          "team": "NE",
+          "opponent_team": "CHI",
+          "value": 7
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 1
+        }
+      ],
+      "market_hr": "7/10",
+      "p7_20_game": 1,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 3,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 4,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 5,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 6,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 7,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Romeo Doubs",
+      "player_id": "00-0037816",
+      "position": "WR",
+      "team": "NE",
+      "market": {
+        "line": 21.5,
+        "over_price": -116,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 29
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 42
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 16
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 58
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 49
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_PIT_NE",
+          "team": "NE",
+          "opponent_team": "PIT",
+          "value": 96
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "game_id": "2026_01_NE_SEA",
+          "team": "NE",
+          "opponent_team": "SEA",
+          "value": 0
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "game_id": "2025_17_BAL_GB",
+          "team": "GB",
+          "opponent_team": "BAL",
+          "value": 62
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "game_id": "2025_16_GB_CHI",
+          "team": "GB",
+          "opponent_team": "CHI",
+          "value": 84
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "game_id": "2025_15_GB_DEN",
+          "team": "GB",
+          "opponent_team": "DEN",
+          "value": 36
+        }
+      ],
+      "market_hr": "8/10",
+      "p7_20_game": 1.65,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Romeo Doubs",
+      "player_id": "00-0037816",
+      "position": "WR",
+      "team": "NE",
+      "market": {
+        "line": 1.5,
+        "over_price": -233,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 6
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_PIT_NE",
+          "team": "NE",
+          "opponent_team": "PIT",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "game_id": "2026_01_NE_SEA",
+          "team": "NE",
+          "opponent_team": "SEA",
+          "value": 0
+        },
+        {
+          "season": 2025,
+          "week": 17,
+          "game_id": "2025_17_BAL_GB",
+          "team": "GB",
+          "opponent_team": "BAL",
+          "value": 3
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "game_id": "2025_16_GB_CHI",
+          "team": "GB",
+          "opponent_team": "CHI",
+          "value": 5
+        },
+        {
+          "season": 2025,
+          "week": 15,
+          "game_id": "2025_15_GB_DEN",
+          "team": "GB",
+          "opponent_team": "DEN",
+          "value": 2
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": 0.33,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 3,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 4,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 5,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 6,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Eli Raridon",
+      "player_id": "00-0041395",
+      "position": "TE",
+      "team": "NE",
+      "market": {
+        "line": 18.5,
+        "over_price": -114,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 61
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 69
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 6
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 52
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_NE_MIA",
+          "team": "NE",
+          "opponent_team": "MIA",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_NE_CHI",
+          "team": "NE",
+          "opponent_team": "CHI",
+          "value": 56
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 11
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 57
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 12
+        },
+        {
+          "season": 2026,
+          "week": 2,
+          "game_id": "2026_02_PIT_NE",
+          "team": "NE",
+          "opponent_team": "PIT",
+          "value": 30
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": null,
+      "p7_observation_count": 11,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Rhamondre Stevenson",
+      "player_id": "00-0036875",
+      "position": "RB",
+      "team": "NE",
+      "market": {
+        "line": 55.5,
+        "over_price": -111,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 92
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 109
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 32
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_NE_MIA",
+          "team": "NE",
+          "opponent_team": "MIA",
+          "value": 82
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_NE_CHI",
+          "team": "NE",
+          "opponent_team": "CHI",
+          "value": 22
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 36
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 64
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 47
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 22
+        }
+      ],
+      "market_hr": "4/10",
+      "p7_20_game": 10.61,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 5,
+          "hr": "5/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "hr": "1/10"
+        }
+      ]
+    },
+    {
+      "player": "Rhamondre Stevenson",
+      "player_id": "00-0036875",
+      "position": "RB",
+      "team": "NE",
+      "market": {
+        "line": 2.5,
+        "over_price": -196,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_NE_MIA",
+          "team": "NE",
+          "opponent_team": "MIA",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_NE_CHI",
+          "team": "NE",
+          "opponent_team": "CHI",
+          "value": 5
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 0
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 3
+        }
+      ],
+      "market_hr": "8/10",
+      "p7_20_game": 1,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 3,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 4,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 5,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 6,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Aaron Jones",
+      "player_id": "00-0033293",
+      "position": "RB",
+      "team": "MIN",
+      "market": {
+        "line": 37.5,
+        "over_price": -112,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "team": "MIN",
+          "opponent_team": "CAR",
+          "value": 56
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "team": "MIN",
+          "opponent_team": "ATL",
+          "value": 40
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "team": "MIN",
+          "opponent_team": "SF",
+          "value": 30
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_MIN_GB",
+          "team": "MIN",
+          "opponent_team": "GB",
+          "value": 47
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_BUF_MIN",
+          "team": "MIN",
+          "opponent_team": "BUF",
+          "value": 16
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_MIN_DET",
+          "team": "MIN",
+          "opponent_team": "DET",
+          "value": 22
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_IND_MIN",
+          "team": "MIN",
+          "opponent_team": "IND",
+          "value": 26
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_MIN_NO",
+          "team": "MIN",
+          "opponent_team": "NO",
+          "value": 113
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_MIA_MIN",
+          "team": "MIN",
+          "opponent_team": "MIA",
+          "value": 94
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_MIN_TB",
+          "team": "MIN",
+          "opponent_team": "TB",
+          "value": 58
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": 17.98,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 7,
+          "hr": "7/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 1,
+          "hr": "1/10"
+        }
+      ]
+    },
+    {
+      "player": "Aaron Jones",
+      "player_id": "00-0033293",
+      "position": "RB",
+      "team": "MIN",
+      "market": {
+        "line": 1.5,
+        "over_price": -134,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "team": "MIN",
+          "opponent_team": "CAR",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "team": "MIN",
+          "opponent_team": "ATL",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "team": "MIN",
+          "opponent_team": "SF",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_MIN_GB",
+          "team": "MIN",
+          "opponent_team": "GB",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_BUF_MIN",
+          "team": "MIN",
+          "opponent_team": "BUF",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_MIN_DET",
+          "team": "MIN",
+          "opponent_team": "DET",
+          "value": 2
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_IND_MIN",
+          "team": "MIN",
+          "opponent_team": "IND",
+          "value": 1
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_MIN_NO",
+          "team": "MIN",
+          "opponent_team": "NO",
+          "value": 3
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_MIA_MIN",
+          "team": "MIN",
+          "opponent_team": "MIA",
+          "value": 4
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_MIN_TB",
+          "team": "MIN",
+          "opponent_team": "TB",
+          "value": 5
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": 0,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 2,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 3,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 4,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 5,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 6,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 7,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 8,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Jordan Mason",
+      "player_id": "00-0037525",
+      "position": "RB",
+      "team": "MIN",
+      "market": {
+        "line": 49.5,
+        "over_price": -108,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_CAR_MIN",
+          "team": "MIN",
+          "opponent_team": "CAR",
+          "value": 55
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_ATL_MIN",
+          "team": "MIN",
+          "opponent_team": "ATL",
+          "value": 58
+        },
+        {
+          "season": 2026,
+          "week": 11,
+          "game_id": "2026_11_MIN_SF",
+          "team": "MIN",
+          "opponent_team": "SF",
+          "value": 38
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_MIN_GB",
+          "team": "MIN",
+          "opponent_team": "GB",
+          "value": 59
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_BUF_MIN",
+          "team": "MIN",
+          "opponent_team": "BUF",
+          "value": 35
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_MIN_DET",
+          "team": "MIN",
+          "opponent_team": "DET",
+          "value": 20
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_IND_MIN",
+          "team": "MIN",
+          "opponent_team": "IND",
+          "value": 68
+        },
+        {
+          "season": 2026,
+          "week": 1,
+          "game_id": "2026_01_GB_MIN",
+          "team": "MIN",
+          "opponent_team": "GB",
+          "value": 59
+        },
+        {
+          "season": 2025,
+          "week": 18,
+          "game_id": "2025_18_GB_MIN",
+          "team": "MIN",
+          "opponent_team": "GB",
+          "value": 94
+        },
+        {
+          "season": 2025,
+          "week": 16,
+          "game_id": "2025_16_MIN_NYG",
+          "team": "MIN",
+          "opponent_team": "NYG",
+          "value": 5
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": 9.95,
+      "p7_observation_count": 20,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 9,
+          "hr": "9/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 8,
+          "hr": "8/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 2,
+          "hr": "2/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 1,
+          "hr": "1/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    },
+    {
+      "player": "Corey Kiner",
+      "player_id": "00-0040556",
+      "position": "RB",
+      "team": "NE",
+      "market": {
+        "line": 19.5,
+        "over_price": -109,
+        "sportsbook": "DraftKings"
+      },
+      "historical_sample": "L10",
+      "observations": [
+        {
+          "season": 2026,
+          "week": 13,
+          "game_id": "2026_13_BUF_NE",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 16
+        },
+        {
+          "season": 2026,
+          "week": 12,
+          "game_id": "2026_12_NE_LAC",
+          "team": "NE",
+          "opponent_team": "LAC",
+          "value": 28
+        },
+        {
+          "season": 2026,
+          "week": 10,
+          "game_id": "2026_10_NE_DET",
+          "team": "NE",
+          "opponent_team": "DET",
+          "value": 25
+        },
+        {
+          "season": 2026,
+          "week": 9,
+          "game_id": "2026_09_GB_NE",
+          "team": "NE",
+          "opponent_team": "GB",
+          "value": 55
+        },
+        {
+          "season": 2026,
+          "week": 8,
+          "game_id": "2026_08_NE_MIA",
+          "team": "NE",
+          "opponent_team": "MIA",
+          "value": 38
+        },
+        {
+          "season": 2026,
+          "week": 7,
+          "game_id": "2026_07_NE_CHI",
+          "team": "NE",
+          "opponent_team": "CHI",
+          "value": 13
+        },
+        {
+          "season": 2026,
+          "week": 6,
+          "game_id": "2026_06_NYJ_NE",
+          "team": "NE",
+          "opponent_team": "NYJ",
+          "value": 57
+        },
+        {
+          "season": 2026,
+          "week": 5,
+          "game_id": "2026_05_LV_NE",
+          "team": "NE",
+          "opponent_team": "LV",
+          "value": 52
+        },
+        {
+          "season": 2026,
+          "week": 4,
+          "game_id": "2026_04_NE_BUF",
+          "team": "NE",
+          "opponent_team": "BUF",
+          "value": 0
+        },
+        {
+          "season": 2026,
+          "week": 3,
+          "game_id": "2026_03_NE_JAX",
+          "team": "NE",
+          "opponent_team": "JAX",
+          "value": 18
+        }
+      ],
+      "market_hr": "6/10",
+      "p7_20_game": null,
+      "p7_observation_count": 16,
+      "ladder": [
+        {
+          "threshold": 20,
+          "hits": 6,
+          "hr": "6/10"
+        },
+        {
+          "threshold": 30,
+          "hits": 4,
+          "hr": "4/10"
+        },
+        {
+          "threshold": 40,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 50,
+          "hits": 3,
+          "hr": "3/10"
+        },
+        {
+          "threshold": 60,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 75,
+          "hits": 0,
+          "hr": "0/10"
+        },
+        {
+          "threshold": 100,
+          "hits": 0,
+          "hr": "0/10"
+        }
+      ]
+    }
+  ],
+  "screened_players": [
+    {
+      "player": "Kirk Cousins",
+      "position": "QB",
+      "market_count": 33
+    },
+    {
+      "player": "Tommy DeVito",
+      "position": "QB",
+      "market_count": 31
+    },
+    {
+      "player": "Justin Jefferson",
+      "position": "WR",
+      "market_count": 30
+    },
+    {
+      "player": "T.J. Hockenson",
+      "position": "TE",
+      "market_count": 25
+    },
+    {
+      "player": "Jordan Addison",
+      "position": "WR",
+      "market_count": 22
+    },
+    {
+      "player": "Mack Hollins",
+      "position": "WR",
+      "market_count": 21
+    },
+    {
+      "player": "Demario Douglas",
+      "position": "WR",
+      "market_count": 21
+    },
+    {
+      "player": "Hunter Henry",
+      "position": "TE",
+      "market_count": 18
+    },
+    {
+      "player": "Romeo Doubs",
+      "position": "WR",
+      "market_count": 18
+    },
+    {
+      "player": "Eli Raridon",
+      "position": "TE",
+      "market_count": 17
+    },
+    {
+      "player": "Rhamondre Stevenson",
+      "position": "RB",
+      "market_count": 51
+    },
+    {
+      "player": "Tai Felton",
+      "position": "WR",
+      "market_count": 14
+    },
+    {
+      "player": "Aaron Jones",
+      "position": "RB",
+      "market_count": 44
+    },
+    {
+      "player": "Jordan Mason",
+      "position": "RB",
+      "market_count": 26
+    },
+    {
+      "player": "Corey Kiner",
+      "position": "RB",
+      "market_count": 11
+    }
+  ],
+  "screened_market_rows": 382,
+  "notes": [
+    "Only core markets analyzed: QB passing yards; RB rushing yards and receptions; WR/TE receiving yards and receptions.",
+    "DraftKings used because FanDuel had no rows for this game in the source snapshot.",
+    "Main market line selected as the available line with over odds numerically closest to -110.",
+    "Historical market HR uses strict over at the half-point market line; fixed ladder thresholds use inclusive >= threshold.",
+    "P7 replaces the file's default P15 at the user's explicit direction."
+  ]
+}
