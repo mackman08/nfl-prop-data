@@ -1,0 +1,1764 @@
+{
+  "stage": 5,
+  "season": 2026,
+  "week": 14,
+  "scope": "Custom — Sunday, December 13, 2026 games kicking off before 2:00 PM ET",
+  "historical_sample": "L10",
+  "historical_sample_n": 10,
+  "historical_cutoff": "2026-12-07T23:59:59-05:00",
+  "record_count": 5,
+  "state_id": "STATE-5-W14-2026-SUN-BEFORE-1400ET-L10-P10-FD-20261211",
+  "parent_state_id": "STATE-4-W14-2026-SUN-BEFORE-1400ET-L10-P10-FD-20261211",
+  "analysis_date": "2026-12-11",
+  "input_validation": {
+    "stage4_state_exists_and_complete": true,
+    "stage1_state_locked": true,
+    "stage2_state_locked": true,
+    "stage3_state_locked": true,
+    "stage4_parent_chain_valid": true,
+    "stage2_candidate_count": 99,
+    "stage3_candidate_count": 99,
+    "stage4_selected_count": 4,
+    "no_prior_stage_reconstruction": true
+  },
+  "rules_applied": {
+    "final_portfolio_leg_minimum_hr": "≥70% L10",
+    "balanced_and_price_seeking_hr_hierarchy": "≥80% preferred; 70–79% permissible when necessary; <70% prohibited",
+    "low_variance_hr_hierarchy": "≥90% preferred; ≥80% acceptable; 70–79% permissible when necessary; <70% prohibited",
+    "low_variance_exactly_two_legs": true,
+    "balanced_maximum_two_legs": true,
+    "price_seeking_low_maximum_three_legs": true,
+    "price_seeking_medium_maximum_four_legs": true,
+    "price_seeking_high_maximum_five_legs": true,
+    "price_seeking_base": "Balanced",
+    "price_seeking_additions": {
+      "low": 1,
+      "medium": 2,
+      "high": 3
+    },
+    "threshold_philosophy": "Prefer Floors / strongest conservative lines",
+    "no_forced_payout_target": true,
+    "combined_odds": "Mathematical estimated odds, not automatically a FanDuel quote",
+    "no_tier3_in_low_variance": true,
+    "price_seeking_does_not_lower_leg_evidence_standard": true,
+    "no_duplicate_players_within_each_portfolio": true
+  },
+  "portfolios": [
+    {
+      "name": "LOW VARIANCE",
+      "leg_count": 2,
+      "legs": [
+        {
+          "player": "RJ Harvey",
+          "team": "DEN",
+          "position": "RB",
+          "game": "Denver Broncos @ New York Jets",
+          "market": "Rushing Yards",
+          "side": "Over",
+          "threshold": 5,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 10,
+            "denominator": 10,
+            "hit_rate": "10/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_MIA_DEN",
+                "value": 17
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_DEN_ARI",
+                "value": 6
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_SEA_DEN",
+                "value": 25
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_DEN_LAC",
+                "value": 7
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DEN_SF",
+                "value": 25
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_LA_DEN",
+                "value": 6
+              },
+              {
+                "season": 2026,
+                "week": 1,
+                "game_id": "2026_01_DEN_KC",
+                "value": 18
+              },
+              {
+                "season": 2025,
+                "week": 18,
+                "game_id": "2025_18_LAC_DEN",
+                "value": 28
+              },
+              {
+                "season": 2025,
+                "week": 17,
+                "game_id": "2025_17_DEN_KC",
+                "value": 43
+              },
+              {
+                "season": 2025,
+                "week": 16,
+                "game_id": "2025_16_JAX_DEN",
+                "value": 50
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 4.9,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 0.1,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -800,
+            "display_price": "-800 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Jets defense allows successful runs at a high rate and weather is calm; passing-specific edge for Bo Nix is modest.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Calm weather; Jets defense allows successful runs at a high rate, favourable to Denver rushing props."
+            }
+          },
+          "rationale": "10/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        },
+        {
+          "player": "Derrick Henry",
+          "team": "BAL",
+          "position": "RB",
+          "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+          "market": "Rushing Yards",
+          "side": "Over",
+          "threshold": 40,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 9,
+            "denominator": 10,
+            "hit_rate": "9/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_BAL_HOU",
+                "value": 83
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_BAL_CAR",
+                "value": 94
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_LAC_BAL",
+                "value": 10
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_JAX_BAL",
+                "value": 57
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_BAL_BUF",
+                "value": 53
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_CIN_BAL",
+                "value": 45
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_BAL_CLE",
+                "value": 58
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_BAL_ATL",
+                "value": 102
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_TEN_BAL",
+                "value": 73
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_BAL_DAL",
+                "value": 89
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 52.2,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": -12.2,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -400,
+            "display_price": "-400 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Mixed",
+            "implication": "Mild, low-wind weather; both defenses show tight-end vulnerabilities in the weekly matchup data.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Mild, low-wind weather; both defenses show tight-end vulnerabilities in the weekly matchup data."
+            }
+          },
+          "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
+        }
+      ],
+      "construction": "Exactly two conservative FLOOR legs; both have at least 9/10 L10.",
+      "combined_odds": {
+        "decimal_odds": 1.4063,
+        "american_odds": -246,
+        "display": "-246",
+        "note": "Mathematical estimate from individual prices; not a quoted FanDuel parlay price. Assumes independence; actual same-game correlation may materially change combined odds."
+      },
+      "eligibility": "Every leg meets the minimum 7/10 L10 requirement; all legs also meet the preferred 8/10 hierarchy.",
+      "tier3_used": false
+    },
+    {
+      "name": "BALANCED",
+      "leg_count": 2,
+      "legs": [
+        {
+          "player": "Jameson Williams",
+          "team": "DET",
+          "position": "WR",
+          "game": "Tennessee Titans @ Detroit Lions",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 40,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 8,
+            "denominator": 10,
+            "hit_rate": "8/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_DET_ATL",
+                "value": 28
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_CHI_DET",
+                "value": 68
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_TB_DET",
+                "value": 93
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_NE_DET",
+                "value": 50
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_DET_MIA",
+                "value": 31
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_MIN_DET",
+                "value": 70
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_GB_DET",
+                "value": 91
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_DET_ARI",
+                "value": 47
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DET_CAR",
+                "value": 102
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_NYJ_DET",
+                "value": 49
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 30.7,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 9.3,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -330,
+            "display_price": "-330 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Indoor environment plus a favourable passing matchup profile (Tennessee pass-yard vulnerability; Detroit passing-TD vulnerability).",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Indoor Ford Field; Tennessee is rated the softest defense for passing yards and Detroit allows elevated passing-TD production."
+            }
+          },
+          "rationale": "8/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        },
+        {
+          "player": "Dalton Schultz",
+          "team": "HOU",
+          "position": "TE",
+          "game": "Houston Texans @ Washington Commanders",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 10,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 8,
+            "denominator": 10,
+            "hit_rate": "8/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_HOU_PIT",
+                "value": 5
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_BAL_HOU",
+                "value": 26
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_IND_HOU",
+                "value": 11
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_HOU_CLE",
+                "value": 11
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_HOU_LAC",
+                "value": 42
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_NYG_HOU",
+                "value": 45
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_HOU_JAX",
+                "value": 33
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_HOU_TEN",
+                "value": 30
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DAL_HOU",
+                "value": 9
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_HOU_IND",
+                "value": 30
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 8.9,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 1.1,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -330,
+            "display_price": "-330 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Washington is a favourable tight-end receiving matchup; weather is benign.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Calm weather; Washington allows 74 TE receiving yards per game, a favourable tight-end matchup."
+            }
+          },
+          "rationale": "8/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        }
+      ],
+      "construction": "Two FLOOR legs with 8/10 L10; selected across separate games to reduce concentration.",
+      "combined_odds": {
+        "decimal_odds": 1.6979,
+        "american_odds": -143,
+        "display": "-143",
+        "note": "Mathematical estimate from individual prices; not a quoted FanDuel parlay price. Assumes independence; actual same-game correlation may materially change combined odds."
+      },
+      "eligibility": "Every leg meets the minimum 7/10 L10 requirement; all legs also meet the preferred 8/10 hierarchy.",
+      "tier3_used": false
+    },
+    {
+      "name": "PRICE SEEKING — LOW",
+      "leg_count": 3,
+      "legs": [
+        {
+          "player": "Jameson Williams",
+          "team": "DET",
+          "position": "WR",
+          "game": "Tennessee Titans @ Detroit Lions",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 40,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 8,
+            "denominator": 10,
+            "hit_rate": "8/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_DET_ATL",
+                "value": 28
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_CHI_DET",
+                "value": 68
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_TB_DET",
+                "value": 93
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_NE_DET",
+                "value": 50
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_DET_MIA",
+                "value": 31
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_MIN_DET",
+                "value": 70
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_GB_DET",
+                "value": 91
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_DET_ARI",
+                "value": 47
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DET_CAR",
+                "value": 102
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_NYJ_DET",
+                "value": 49
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 30.7,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 9.3,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -330,
+            "display_price": "-330 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Indoor environment plus a favourable passing matchup profile (Tennessee pass-yard vulnerability; Detroit passing-TD vulnerability).",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Indoor Ford Field; Tennessee is rated the softest defense for passing yards and Detroit allows elevated passing-TD production."
+            }
+          },
+          "rationale": "8/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        },
+        {
+          "player": "Dalton Schultz",
+          "team": "HOU",
+          "position": "TE",
+          "game": "Houston Texans @ Washington Commanders",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 10,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 8,
+            "denominator": 10,
+            "hit_rate": "8/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_HOU_PIT",
+                "value": 5
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_BAL_HOU",
+                "value": 26
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_IND_HOU",
+                "value": 11
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_HOU_CLE",
+                "value": 11
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_HOU_LAC",
+                "value": 42
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_NYG_HOU",
+                "value": 45
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_HOU_JAX",
+                "value": 33
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_HOU_TEN",
+                "value": 30
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DAL_HOU",
+                "value": 9
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_HOU_IND",
+                "value": 30
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 8.9,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 1.1,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -330,
+            "display_price": "-330 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Washington is a favourable tight-end receiving matchup; weather is benign.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Calm weather; Washington allows 74 TE receiving yards per game, a favourable tight-end matchup."
+            }
+          },
+          "rationale": "8/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        },
+        {
+          "player": "Derrick Henry",
+          "team": "BAL",
+          "position": "RB",
+          "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+          "market": "Rushing Yards",
+          "side": "Over",
+          "threshold": 40,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 9,
+            "denominator": 10,
+            "hit_rate": "9/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_BAL_HOU",
+                "value": 83
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_BAL_CAR",
+                "value": 94
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_LAC_BAL",
+                "value": 10
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_JAX_BAL",
+                "value": 57
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_BAL_BUF",
+                "value": 53
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_CIN_BAL",
+                "value": 45
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_BAL_CLE",
+                "value": 58
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_BAL_ATL",
+                "value": 102
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_TEN_BAL",
+                "value": 73
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_BAL_DAL",
+                "value": 89
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 52.2,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": -12.2,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -400,
+            "display_price": "-400 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Mixed",
+            "implication": "Mild, low-wind weather; both defenses show tight-end vulnerabilities in the weekly matchup data.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Mild, low-wind weather; both defenses show tight-end vulnerabilities in the weekly matchup data."
+            }
+          },
+          "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
+        }
+      ],
+      "construction": "Balanced plus one additional distinct-player FLOOR leg.",
+      "combined_odds": {
+        "decimal_odds": 2.1224,
+        "american_odds": 112,
+        "display": "+112",
+        "note": "Mathematical estimate from individual prices; not a quoted FanDuel parlay price. Assumes independence; actual same-game correlation may materially change combined odds."
+      },
+      "eligibility": "Every leg meets the minimum 7/10 L10 requirement; all legs also meet the preferred 8/10 hierarchy.",
+      "tier3_used": false
+    },
+    {
+      "name": "PRICE SEEKING — MEDIUM",
+      "leg_count": 4,
+      "legs": [
+        {
+          "player": "Jameson Williams",
+          "team": "DET",
+          "position": "WR",
+          "game": "Tennessee Titans @ Detroit Lions",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 40,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 8,
+            "denominator": 10,
+            "hit_rate": "8/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_DET_ATL",
+                "value": 28
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_CHI_DET",
+                "value": 68
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_TB_DET",
+                "value": 93
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_NE_DET",
+                "value": 50
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_DET_MIA",
+                "value": 31
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_MIN_DET",
+                "value": 70
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_GB_DET",
+                "value": 91
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_DET_ARI",
+                "value": 47
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DET_CAR",
+                "value": 102
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_NYJ_DET",
+                "value": 49
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 30.7,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 9.3,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -330,
+            "display_price": "-330 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Indoor environment plus a favourable passing matchup profile (Tennessee pass-yard vulnerability; Detroit passing-TD vulnerability).",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Indoor Ford Field; Tennessee is rated the softest defense for passing yards and Detroit allows elevated passing-TD production."
+            }
+          },
+          "rationale": "8/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        },
+        {
+          "player": "Dalton Schultz",
+          "team": "HOU",
+          "position": "TE",
+          "game": "Houston Texans @ Washington Commanders",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 10,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 8,
+            "denominator": 10,
+            "hit_rate": "8/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_HOU_PIT",
+                "value": 5
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_BAL_HOU",
+                "value": 26
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_IND_HOU",
+                "value": 11
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_HOU_CLE",
+                "value": 11
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_HOU_LAC",
+                "value": 42
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_NYG_HOU",
+                "value": 45
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_HOU_JAX",
+                "value": 33
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_HOU_TEN",
+                "value": 30
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DAL_HOU",
+                "value": 9
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_HOU_IND",
+                "value": 30
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 8.9,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 1.1,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -330,
+            "display_price": "-330 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Washington is a favourable tight-end receiving matchup; weather is benign.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Calm weather; Washington allows 74 TE receiving yards per game, a favourable tight-end matchup."
+            }
+          },
+          "rationale": "8/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        },
+        {
+          "player": "Derrick Henry",
+          "team": "BAL",
+          "position": "RB",
+          "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+          "market": "Rushing Yards",
+          "side": "Over",
+          "threshold": 40,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 9,
+            "denominator": 10,
+            "hit_rate": "9/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_BAL_HOU",
+                "value": 83
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_BAL_CAR",
+                "value": 94
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_LAC_BAL",
+                "value": 10
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_JAX_BAL",
+                "value": 57
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_BAL_BUF",
+                "value": 53
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_CIN_BAL",
+                "value": 45
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_BAL_CLE",
+                "value": 58
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_BAL_ATL",
+                "value": 102
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_TEN_BAL",
+                "value": 73
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_BAL_DAL",
+                "value": 89
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 52.2,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": -12.2,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -400,
+            "display_price": "-400 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Mixed",
+            "implication": "Mild, low-wind weather; both defenses show tight-end vulnerabilities in the weekly matchup data.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Mild, low-wind weather; both defenses show tight-end vulnerabilities in the weekly matchup data."
+            }
+          },
+          "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
+        },
+        {
+          "player": "Drake London",
+          "team": "ATL",
+          "position": "WR",
+          "game": "Atlanta Falcons @ Cleveland Browns",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 30,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 9,
+            "denominator": 10,
+            "hit_rate": "9/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_DET_ATL",
+                "value": 88
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_ATL_MIN",
+                "value": 108
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_KC_ATL",
+                "value": 109
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_CIN_ATL",
+                "value": 68
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_ATL_TB",
+                "value": 8
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_SF_ATL",
+                "value": 66
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_CHI_ATL",
+                "value": 62
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_BAL_ATL",
+                "value": 118
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_ATL_NO",
+                "value": 96
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_ATL_GB",
+                "value": 194
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 25.1,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 4.9,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -470,
+            "display_price": "-470 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Mixed",
+            "implication": "Rain/wind forecast increases passing and receiving variance.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Rain and gusty winds; Cleveland allows completions at an elevated rate, but weather tempers passing/receiving reliability."
+            }
+          },
+          "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
+        }
+      ],
+      "construction": "Balanced plus two additional distinct-player FLOOR legs.",
+      "combined_odds": {
+        "decimal_odds": 2.5739,
+        "american_odds": 157,
+        "display": "+157",
+        "note": "Mathematical estimate from individual prices; not a quoted FanDuel parlay price. Assumes independence; actual same-game correlation may materially change combined odds."
+      },
+      "eligibility": "Every leg meets the minimum 7/10 L10 requirement; all legs also meet the preferred 8/10 hierarchy.",
+      "tier3_used": false
+    },
+    {
+      "name": "PRICE SEEKING — HIGH",
+      "leg_count": 5,
+      "legs": [
+        {
+          "player": "Jameson Williams",
+          "team": "DET",
+          "position": "WR",
+          "game": "Tennessee Titans @ Detroit Lions",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 40,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 8,
+            "denominator": 10,
+            "hit_rate": "8/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_DET_ATL",
+                "value": 28
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_CHI_DET",
+                "value": 68
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_TB_DET",
+                "value": 93
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_NE_DET",
+                "value": 50
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_DET_MIA",
+                "value": 31
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_MIN_DET",
+                "value": 70
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_GB_DET",
+                "value": 91
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_DET_ARI",
+                "value": 47
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DET_CAR",
+                "value": 102
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_NYJ_DET",
+                "value": 49
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 30.7,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 9.3,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -330,
+            "display_price": "-330 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Indoor environment plus a favourable passing matchup profile (Tennessee pass-yard vulnerability; Detroit passing-TD vulnerability).",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Indoor Ford Field; Tennessee is rated the softest defense for passing yards and Detroit allows elevated passing-TD production."
+            }
+          },
+          "rationale": "8/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        },
+        {
+          "player": "Dalton Schultz",
+          "team": "HOU",
+          "position": "TE",
+          "game": "Houston Texans @ Washington Commanders",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 10,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 8,
+            "denominator": 10,
+            "hit_rate": "8/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_HOU_PIT",
+                "value": 5
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_BAL_HOU",
+                "value": 26
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_IND_HOU",
+                "value": 11
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_HOU_CLE",
+                "value": 11
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_HOU_LAC",
+                "value": 42
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_NYG_HOU",
+                "value": 45
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_HOU_JAX",
+                "value": 33
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_HOU_TEN",
+                "value": 30
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_DAL_HOU",
+                "value": 9
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_HOU_IND",
+                "value": 30
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 8.9,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 1.1,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -330,
+            "display_price": "-330 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Supportive",
+            "implication": "Washington is a favourable tight-end receiving matchup; weather is benign.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Calm weather; Washington allows 74 TE receiving yards per game, a favourable tight-end matchup."
+            }
+          },
+          "rationale": "8/10 L10 at the selected FLOOR line. Supportive Stage 3 context."
+        },
+        {
+          "player": "Derrick Henry",
+          "team": "BAL",
+          "position": "RB",
+          "game": "Tampa Bay Buccaneers @ Baltimore Ravens",
+          "market": "Rushing Yards",
+          "side": "Over",
+          "threshold": 40,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 9,
+            "denominator": 10,
+            "hit_rate": "9/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_BAL_HOU",
+                "value": 83
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_BAL_CAR",
+                "value": 94
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_LAC_BAL",
+                "value": 10
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_JAX_BAL",
+                "value": 57
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_BAL_BUF",
+                "value": 53
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_CIN_BAL",
+                "value": 45
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_BAL_CLE",
+                "value": 58
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_BAL_ATL",
+                "value": 102
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_TEN_BAL",
+                "value": 73
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_BAL_DAL",
+                "value": 89
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 52.2,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": -12.2,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -400,
+            "display_price": "-400 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Mixed",
+            "implication": "Mild, low-wind weather; both defenses show tight-end vulnerabilities in the weekly matchup data.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Mild, low-wind weather; both defenses show tight-end vulnerabilities in the weekly matchup data."
+            }
+          },
+          "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
+        },
+        {
+          "player": "Drake London",
+          "team": "ATL",
+          "position": "WR",
+          "game": "Atlanta Falcons @ Cleveland Browns",
+          "market": "Receiving Yards",
+          "side": "Over",
+          "threshold": 30,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 9,
+            "denominator": 10,
+            "hit_rate": "9/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_DET_ATL",
+                "value": 88
+              },
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_ATL_MIN",
+                "value": 108
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_KC_ATL",
+                "value": 109
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_CIN_ATL",
+                "value": 68
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_ATL_TB",
+                "value": 8
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_SF_ATL",
+                "value": 66
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_CHI_ATL",
+                "value": 62
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_BAL_ATL",
+                "value": 118
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_ATL_NO",
+                "value": 96
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_ATL_GB",
+                "value": 194
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 25.1,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 4.9,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -470,
+            "display_price": "-470 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Mixed",
+            "implication": "Rain/wind forecast increases passing and receiving variance.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Rain and gusty winds; Cleveland allows completions at an elevated rate, but weather tempers passing/receiving reliability."
+            }
+          },
+          "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
+        },
+        {
+          "player": "Braelon Allen",
+          "team": "NYJ",
+          "position": "RB",
+          "game": "Denver Broncos @ New York Jets",
+          "market": "Rushing Yards",
+          "side": "Over",
+          "threshold": 25,
+          "band": "FLOOR",
+          "historical_evidence": {
+            "sample": "L10",
+            "hits": 9,
+            "denominator": 10,
+            "hit_rate": "9/10",
+            "observations": [
+              {
+                "season": 2026,
+                "week": 12,
+                "game_id": "2026_12_NYJ_MIA",
+                "value": 54
+              },
+              {
+                "season": 2026,
+                "week": 11,
+                "game_id": "2026_11_NYJ_LAC",
+                "value": 75
+              },
+              {
+                "season": 2026,
+                "week": 10,
+                "game_id": "2026_10_BUF_NYJ",
+                "value": 40
+              },
+              {
+                "season": 2026,
+                "week": 9,
+                "game_id": "2026_09_NYJ_KC",
+                "value": 33
+              },
+              {
+                "season": 2026,
+                "week": 8,
+                "game_id": "2026_08_LV_NYJ",
+                "value": 147
+              },
+              {
+                "season": 2026,
+                "week": 7,
+                "game_id": "2026_07_MIA_NYJ",
+                "value": 104
+              },
+              {
+                "season": 2026,
+                "week": 6,
+                "game_id": "2026_06_NYJ_NE",
+                "value": 78
+              },
+              {
+                "season": 2026,
+                "week": 5,
+                "game_id": "2026_05_CLE_NYJ",
+                "value": 116
+              },
+              {
+                "season": 2026,
+                "week": 4,
+                "game_id": "2026_04_NYJ_CHI",
+                "value": 59
+              },
+              {
+                "season": 2026,
+                "week": 3,
+                "game_id": "2026_03_NYJ_DET",
+                "value": 14
+              }
+            ]
+          },
+          "distribution_floor_evidence": {
+            "p10_20_game": 6.8,
+            "p10_observation_count": 20,
+            "threshold_minus_p10": 18.2,
+            "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
+          },
+          "sportsbook": {
+            "book": "FanDuel",
+            "over_odds": -420,
+            "display_price": "-420 FD",
+            "source": "Locked Stage 2 alternate capture",
+            "source_snapshot": "odds/nfl_player_props_latest.csv"
+          },
+          "current_week_context": {
+            "classification": "Mixed",
+            "implication": "Calm weather; Jets defense allows successful runs at a high rate, favourable to Denver rushing props.",
+            "factors": {
+              "availability": "No candidate-specific adverse practice status found in reviewed official report",
+              "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
+              "matchup_weather": "Calm weather; Jets defense allows successful runs at a high rate, favourable to Denver rushing props."
+            }
+          },
+          "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
+        }
+      ],
+      "construction": "Balanced plus three additional distinct-player FLOOR legs.",
+      "combined_odds": {
+        "decimal_odds": 3.1868,
+        "american_odds": 219,
+        "display": "+219",
+        "note": "Mathematical estimate from individual prices; not a quoted FanDuel parlay price. Assumes independence; actual same-game correlation may materially change combined odds."
+      },
+      "eligibility": "Every leg meets the minimum 7/10 L10 requirement; all legs also meet the preferred 8/10 hierarchy.",
+      "tier3_used": false
+    }
+  ],
+  "validation": {
+    "stage4_input_complete_and_valid": true,
+    "all_five_portfolios_constructed": true,
+    "low_variance_exactly_two_legs": true,
+    "balanced_has_at_most_two_legs": true,
+    "price_seeking_low_equals_balanced_plus_one": true,
+    "price_seeking_medium_equals_balanced_plus_two": true,
+    "price_seeking_high_equals_balanced_plus_three": true,
+    "every_leg_meets_minimum_70_percent": true,
+    "balanced_and_price_seeking_legs_meet_80_percent_preferred_hierarchy": true,
+    "low_variance_legs_meet_90_percent_preferred_hierarchy": true,
+    "no_tier3_low_variance_construction": true,
+    "all_thresholds_valid_and_prices_mapped_to_source": true,
+    "all_l10_hit_rates_recomputed_and_validated": true,
+    "combined_odds_mathematically_valid": true,
+    "no_payout_target_forced": true,
+    "stage1_to_stage4_states_unchanged": true,
+    "stage5_state_complete": true
+  },
+  "sources": {
+    "stage2_state": "state/week14_2026/stage2_state.json",
+    "stage3_state": "state/week14_2026/stage3_sun_before_1400et_state.json",
+    "stage4_state": "state/week14_2026/stage4_state.json",
+    "sportsbook": "odds/nfl_player_props_latest.csv"
+  }
+}
