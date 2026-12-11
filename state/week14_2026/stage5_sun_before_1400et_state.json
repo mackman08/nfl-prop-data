@@ -1624,112 +1624,112 @@
           "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
         },
         {
-          "player": "Braelon Allen",
-          "team": "NYJ",
-          "position": "RB",
-          "game": "Denver Broncos @ New York Jets",
-          "market": "Rushing Yards",
+          "player": "Rome Odunze",
+          "team": "CHI",
+          "position": "WR",
+          "game": "Chicago Bears @ Miami Dolphins",
+          "market": "Receiving Yards",
           "side": "Over",
-          "threshold": 25,
+          "threshold": 30,
           "band": "FLOOR",
           "historical_evidence": {
             "sample": "L10",
-            "hits": 9,
+            "hits": 10,
             "denominator": 10,
-            "hit_rate": "9/10",
+            "hit_rate": "10/10",
             "observations": [
               {
                 "season": 2026,
+                "week": 13,
+                "game_id": "2026_13_JAX_CHI",
+                "value": 129
+              },
+              {
+                "season": 2026,
                 "week": 12,
-                "game_id": "2026_12_NYJ_MIA",
-                "value": 54
+                "game_id": "2026_12_CHI_DET",
+                "value": 87
               },
               {
                 "season": 2026,
                 "week": 11,
-                "game_id": "2026_11_NYJ_LAC",
-                "value": 75
-              },
-              {
-                "season": 2026,
-                "week": 10,
-                "game_id": "2026_10_BUF_NYJ",
-                "value": 40
+                "game_id": "2026_11_NO_CHI",
+                "value": 45
               },
               {
                 "season": 2026,
                 "week": 9,
-                "game_id": "2026_09_NYJ_KC",
-                "value": 33
+                "game_id": "2026_09_TB_CHI",
+                "value": 60
               },
               {
                 "season": 2026,
                 "week": 8,
-                "game_id": "2026_08_LV_NYJ",
-                "value": 147
+                "game_id": "2026_08_CHI_SEA",
+                "value": 87
               },
               {
                 "season": 2026,
                 "week": 7,
-                "game_id": "2026_07_MIA_NYJ",
-                "value": 104
+                "game_id": "2026_07_NE_CHI",
+                "value": 69
               },
               {
                 "season": 2026,
                 "week": 6,
-                "game_id": "2026_06_NYJ_NE",
-                "value": 78
+                "game_id": "2026_06_CHI_ATL",
+                "value": 39
               },
               {
                 "season": 2026,
                 "week": 5,
-                "game_id": "2026_05_CLE_NYJ",
-                "value": 116
+                "game_id": "2026_05_CHI_GB",
+                "value": 40
               },
               {
                 "season": 2026,
                 "week": 4,
                 "game_id": "2026_04_NYJ_CHI",
-                "value": 59
+                "value": 94
               },
               {
                 "season": 2026,
                 "week": 3,
-                "game_id": "2026_03_NYJ_DET",
-                "value": 14
+                "game_id": "2026_03_PHI_CHI",
+                "value": 44
               }
             ]
           },
           "distribution_floor_evidence": {
-            "p10_20_game": 6.8,
+            "p10_20_game": 28.7,
             "p10_observation_count": 20,
-            "threshold_minus_p10": 18.2,
+            "threshold_minus_p10": 1.3,
             "note": "P10 is descriptive historical distribution evidence, not a predicted probability."
           },
           "sportsbook": {
             "book": "FanDuel",
-            "over_odds": -420,
-            "display_price": "-420 FD",
+            "over_odds": -390,
+            "display_price": "-390 FD",
             "source": "Locked Stage 2 alternate capture",
             "source_snapshot": "odds/nfl_player_props_latest.csv"
           },
           "current_week_context": {
             "classification": "Mixed",
-            "implication": "Calm weather; Jets defense allows successful runs at a high rate, favourable to Denver rushing props.",
+            "implication": "Rain/wind forecast increases passing and receiving variance.",
             "factors": {
               "availability": "No candidate-specific adverse practice status found in reviewed official report",
               "role_workload": "Stage 2 contains historical results and market lines, not current-week snap share, route participation, target share, or touch projections. No workload increase/decrease is assumed.",
-              "matchup_weather": "Calm weather; Jets defense allows successful runs at a high rate, favourable to Denver rushing props."
+              "matchup_weather": "Breezy with possible showers; elevated wind adds volatility to passing and receiving props."
             }
           },
-          "rationale": "9/10 L10 at the selected FLOOR line. Mixed Stage 3 context."
+          "rationale": "10/10 L10 at the selected FLOOR line. Mixed Stage 3 context; rain/wind adds receiving variance. P10 is 28.7, close to the 30-yard threshold."
         }
       ],
-      "construction": "Balanced plus three additional distinct-player FLOOR legs.",
+      "construction": "Balanced plus three additional distinct-player FLOOR legs; Rome Odunze replaces the earlier lower-P10 Braelon Allen option to improve distribution-floor positioning.",
       "combined_odds": {
-        "decimal_odds": 3.1868,
-        "american_odds": 219,
-        "display": "+219",
+        "decimal_odds": 3.2339,
+        "american_odds": 223,
+        "display": "+223",
         "note": "Mathematical estimate from individual prices; not a quoted FanDuel parlay price. Assumes independence; actual same-game correlation may materially change combined odds."
       },
       "eligibility": "Every leg meets the minimum 7/10 L10 requirement; all legs also meet the preferred 8/10 hierarchy.",
