@@ -2,22 +2,86 @@
   "stage": 0,
   "season": 2026,
   "week": 14,
-  "scope": "Thursday only",
+  "scope": "Custom — Sunday, December 13, 2026 games kicking off before 2:00 PM ET",
   "historical_sample": "L10",
   "historical_sample_n": 10,
   "historical_cutoff": "2026-12-07T23:59:59-05:00",
   "historical_cutoff_rule": "Completion of the final scheduled game of Week 13",
-  "record_count": 0,
-  "state_id": "STATE-0-W14-2026-THU-L10-20261210",
+  "record_count": 9,
+  "state_id": "STATE-0-W14-2026-SUN-BEFORE-1400ET-L10-20261211",
   "parent_state_id": null,
   "games_in_scope": [
     {
-      "away": "Minnesota Vikings",
-      "away_abbr": "MIN",
-      "home": "New England Patriots",
-      "home_abbr": "NE",
-      "date": "2026-12-10",
-      "kickoff": "8:15 PM ET"
+      "away": "Atlanta Falcons",
+      "away_abbr": "ATL",
+      "home": "Cleveland Browns",
+      "home_abbr": "CLE",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
+    },
+    {
+      "away": "Chicago Bears",
+      "away_abbr": "CHI",
+      "home": "Miami Dolphins",
+      "home_abbr": "MIA",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
+    },
+    {
+      "away": "Denver Broncos",
+      "away_abbr": "DEN",
+      "home": "New York Jets",
+      "home_abbr": "NYJ",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
+    },
+    {
+      "away": "Houston Texans",
+      "away_abbr": "HOU",
+      "home": "Washington Commanders",
+      "home_abbr": "WAS",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
+    },
+    {
+      "away": "Indianapolis Colts",
+      "away_abbr": "IND",
+      "home": "Philadelphia Eagles",
+      "home_abbr": "PHI",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
+    },
+    {
+      "away": "Kansas City Chiefs",
+      "away_abbr": "KC",
+      "home": "Cincinnati Bengals",
+      "home_abbr": "CIN",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
+    },
+    {
+      "away": "New Orleans Saints",
+      "away_abbr": "NO",
+      "home": "Carolina Panthers",
+      "home_abbr": "CAR",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
+    },
+    {
+      "away": "Tampa Bay Buccaneers",
+      "away_abbr": "TB",
+      "home": "Baltimore Ravens",
+      "home_abbr": "BAL",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
+    },
+    {
+      "away": "Tennessee Titans",
+      "away_abbr": "TEN",
+      "home": "Detroit Lions",
+      "home_abbr": "DET",
+      "date": "2026-12-13",
+      "kickoff": "1:00 PM ET"
     }
   ],
   "historical_data_source": "mackman08/nfl-prop-data:data/nfl_prop_model.txt",
