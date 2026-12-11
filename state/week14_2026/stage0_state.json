@@ -87,5 +87,12 @@
   "historical_data_source": "mackman08/nfl-prop-data:data/nfl_prop_model.txt",
   "current_sportsbook_source": "odds/nfl_player_props_latest.csv; FanDuel primary, DraftKings fallback only when specified",
   "methodology": "NFL Weekly Player-Prop Analysis V7.2.9",
-  "records": []
+  "records": [],
+  "percentile_metric": {
+    "name": "P10",
+    "sample_size": 20,
+    "method": "10th percentile using standard linear interpolation",
+    "replaces": "P15"
+  },
+  "methodology_change": "User-directed override: replace the V7.2.9 20-game P15 statistic with 20-game P10. All other Stage 1 methodology remains unchanged."
 }
