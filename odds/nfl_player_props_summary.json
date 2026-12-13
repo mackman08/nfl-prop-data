@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 686,
-      "Receiving Yards": 2105,
-      "Receptions": 1035,
-      "Rushing Yards": 901
+      "Passing Yards": 713,
+      "Receiving Yards": 2356,
+      "Receptions": 1139,
+      "Rushing Yards": 966
     },
     "FanDuel": {
       "Passing Yards": 28,
-      "Receiving Yards": 160,
-      "Receptions": 158,
-      "Rushing Yards": 75
+      "Receiving Yards": 180,
+      "Receptions": 180,
+      "Rushing Yards": 81
     }
   },
   "core_markets_present": [
@@ -81,20 +81,20 @@
     "Tennessee Titans @ Detroit Lions"
   ],
   "markets": {
-    "Alt Passing Yards": 260,
-    "Alt Receiving Yards": 1584,
-    "Alt Receptions": 931,
-    "Alt Rushing Yards": 640,
-    "Passing Yards": 714,
-    "Receiving Yards": 2265,
-    "Receptions": 1193,
-    "Rush + Receiving Yards": 565,
-    "Rushing Yards": 976
+    "Alt Passing Yards": 259,
+    "Alt Receiving Yards": 1816,
+    "Alt Receptions": 1055,
+    "Alt Rushing Yards": 696,
+    "Passing Yards": 741,
+    "Receiving Yards": 2536,
+    "Receptions": 1319,
+    "Rush + Receiving Yards": 584,
+    "Rushing Yards": 1047
   },
   "sportsbooks": {
-    "DraftKings": 5292,
-    "FanDuel": 3836
+    "DraftKings": 5758,
+    "FanDuel": 4295
   },
-  "total_rows": 9128,
+  "total_rows": 10053,
   "validation_mode": "slate-size-agnostic"
 }
