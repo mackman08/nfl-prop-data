@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 261,
-      "Receiving Yards": 691,
-      "Receptions": 342,
-      "Rushing Yards": 327
+      "Passing Yards": 628,
+      "Receiving Yards": 1545,
+      "Receptions": 769,
+      "Rushing Yards": 734
     },
     "FanDuel": {
-      "Passing Yards": 10,
-      "Receiving Yards": 50,
-      "Receptions": 50,
-      "Rushing Yards": 26
+      "Passing Yards": 26,
+      "Receiving Yards": 113,
+      "Receptions": 113,
+      "Rushing Yards": 65
     }
   },
   "core_markets_present": [
@@ -21,22 +21,54 @@
   ],
   "duplicates": 0,
   "event_ids": [
+    "34118015",
+    "34118044",
+    "34118049",
+    "34118056",
     "34118079",
+    "34118085",
+    "34118113",
     "34118146",
+    "34118190",
     "34118217",
     "34118234",
+    "34118240",
     "34118257",
     "36416008",
     "36416009",
+    "36416010",
+    "36416011",
+    "36416012",
+    "36416013",
     "36416014",
+    "36416015",
+    "36416018",
+    "36416019",
+    "36416021",
     "36416022",
     "36416023"
   ],
   "games": [
+    "ATL Falcons @ WAS Commanders",
+    "BAL Ravens @ PIT Steelers",
+    "Baltimore Ravens @ Pittsburgh Steelers",
     "CHI Bears @ BUF Bills",
+    "CIN Bengals @ CAR Panthers",
+    "CLE Browns @ NY Giants",
     "Chicago Bears @ Buffalo Bills",
+    "Cincinnati Bengals @ Carolina Panthers",
+    "Cleveland Browns @ New York Giants",
+    "DAL Cowboys @ LA Rams",
+    "DEN Broncos @ LV Raiders",
     "DET Lions @ MIN Vikings",
+    "Dallas Cowboys @ Los Angeles Rams",
+    "Denver Broncos @ Las Vegas Raiders",
     "Detroit Lions @ Minnesota Vikings",
+    "Indianapolis Colts @ Tennessee Titans",
+    "JAX Jaguars @ HOU Texans",
+    "Jacksonville Jaguars @ Houston Texans",
+    "MIA Dolphins @ GB Packers",
+    "Miami Dolphins @ Green Bay Packers",
     "NE Patriots @ KC Chiefs",
     "New England Patriots @ Kansas City Chiefs",
     "SEA Seahawks @ PHI Eagles",
@@ -45,20 +77,20 @@
     "Seattle Seahawks @ Philadelphia Eagles"
   ],
   "markets": {
-    "Alt Passing Yards": 75,
-    "Alt Receiving Yards": 382,
-    "Alt Receptions": 234,
-    "Alt Rushing Yards": 192,
-    "Passing Yards": 271,
-    "Receiving Yards": 741,
-    "Receptions": 392,
-    "Rush + Receiving Yards": 188,
-    "Rushing Yards": 353
+    "Alt Passing Yards": 192,
+    "Alt Receiving Yards": 968,
+    "Alt Receptions": 587,
+    "Alt Rushing Yards": 431,
+    "Passing Yards": 654,
+    "Receiving Yards": 1658,
+    "Receptions": 882,
+    "Rush + Receiving Yards": 408,
+    "Rushing Yards": 799
   },
   "sportsbooks": {
-    "DraftKings": 1809,
-    "FanDuel": 1019
+    "DraftKings": 4084,
+    "FanDuel": 2495
   },
-  "total_rows": 2828,
+  "total_rows": 6579,
   "validation_mode": "slate-size-agnostic"
 }
