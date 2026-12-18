@@ -1,0 +1,52 @@
+{
+  "stage": 0,
+  "season": 2026,
+  "week": 15,
+  "scope": {
+    "type": "custom",
+    "description": "Saturday games only — December 19, 2026",
+    "games": [
+      {
+        "away_team": "Seattle Seahawks",
+        "home_team": "Philadelphia Eagles",
+        "date": "2026-12-19",
+        "kickoff_et": "17:00"
+      },
+      {
+        "away_team": "Chicago Bears",
+        "home_team": "Buffalo Bills",
+        "date": "2026-12-19",
+        "kickoff_et": "20:20"
+      }
+    ]
+  },
+  "historical_sample": {
+    "label": "L10",
+    "n": 10,
+    "definition": "10 most recent completed regular-season games"
+  },
+  "historical_cutoff": {
+    "rule": "Completion of the final scheduled game of Week 14",
+    "final_game": "Pittsburgh Steelers at Jacksonville Jaguars",
+    "scheduled_date": "2026-12-14",
+    "completion_et": "2026-12-14 23:07",
+    "completion_utc": "2026-12-15T04:07:00Z",
+    "note": "Reported final time used as cutoff; no Week 15 game is eligible."
+  },
+  "record_count": 1,
+  "state_id": "STATE-0-W15-2026-SAT-L10-20261218",
+  "parent_state_id": null,
+  "records": [
+    {
+      "analysis_scope": "NFL Week 15, 2026 Regular Season — Custom: Saturday only",
+      "historical_sample": "L10",
+      "historical_sample_n": 10,
+      "historical_data_source": "mackman08/nfl-prop-data — data/nfl_prop_model.txt",
+      "current_sportsbook_source": "odds/nfl_player_props_latest.csv — FanDuel primary; DraftKings fallback only when specified",
+      "games_in_scope": [
+        "SEA at PHI",
+        "CHI at BUF"
+      ]
+    }
+  ]
+}
