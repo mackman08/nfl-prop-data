@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 793,
-      "Receiving Yards": 2256,
-      "Receptions": 1096,
-      "Rushing Yards": 963
+      "Passing Yards": 757,
+      "Receiving Yards": 2297,
+      "Receptions": 1131,
+      "Rushing Yards": 940
     },
     "FanDuel": {
-      "Passing Yards": 31,
-      "Receiving Yards": 170,
-      "Receptions": 167,
-      "Rushing Yards": 81
+      "Passing Yards": 30,
+      "Receiving Yards": 176,
+      "Receptions": 175,
+      "Rushing Yards": 82
     }
   },
   "core_markets_present": [
@@ -34,10 +34,8 @@
     "34118190",
     "34118217",
     "34118230",
-    "34118234",
     "34118240",
     "34118257",
-    "36416008",
     "36416009",
     "36416010",
     "36416011",
@@ -84,25 +82,23 @@
     "New Orleans Saints @ Tampa Bay Buccaneers",
     "New York Jets @ Arizona Cardinals",
     "SEA Seahawks @ PHI Eagles",
-    "SF 49ers @ LA Chargers",
-    "San Francisco 49ers @ Los Angeles Chargers",
     "Seattle Seahawks @ Philadelphia Eagles"
   ],
   "markets": {
-    "Alt Passing Yards": 291,
-    "Alt Receiving Yards": 1684,
-    "Alt Receptions": 1007,
-    "Alt Rushing Yards": 710,
-    "Passing Yards": 824,
-    "Receiving Yards": 2426,
-    "Receptions": 1263,
-    "Rush + Receiving Yards": 511,
-    "Rushing Yards": 1044
+    "Alt Passing Yards": 282,
+    "Alt Receiving Yards": 1731,
+    "Alt Receptions": 1035,
+    "Alt Rushing Yards": 709,
+    "Passing Yards": 787,
+    "Receiving Yards": 2473,
+    "Receptions": 1306,
+    "Rush + Receiving Yards": 568,
+    "Rushing Yards": 1022
   },
   "sportsbooks": {
-    "DraftKings": 5619,
-    "FanDuel": 4141
+    "DraftKings": 5693,
+    "FanDuel": 4220
   },
-  "total_rows": 9760,
+  "total_rows": 9913,
   "validation_mode": "slate-size-agnostic"
 }
