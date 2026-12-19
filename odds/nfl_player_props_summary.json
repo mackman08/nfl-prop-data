@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 760,
-      "Receiving Yards": 2388,
-      "Receptions": 1180,
-      "Rushing Yards": 996
+      "Passing Yards": 758,
+      "Receiving Yards": 2427,
+      "Receptions": 1196,
+      "Rushing Yards": 980
     },
     "FanDuel": {
       "Passing Yards": 30,
-      "Receiving Yards": 183,
+      "Receiving Yards": 184,
       "Receptions": 182,
-      "Rushing Yards": 82
+      "Rushing Yards": 81
     }
   },
   "core_markets_present": [
@@ -85,20 +85,20 @@
     "Seattle Seahawks @ Philadelphia Eagles"
   ],
   "markets": {
-    "Alt Passing Yards": 283,
-    "Alt Receiving Yards": 1825,
-    "Alt Receptions": 1096,
-    "Alt Rushing Yards": 710,
-    "Passing Yards": 790,
-    "Receiving Yards": 2571,
-    "Receptions": 1362,
-    "Rush + Receiving Yards": 600,
-    "Rushing Yards": 1078
+    "Alt Passing Yards": 280,
+    "Alt Receiving Yards": 1831,
+    "Alt Receptions": 1094,
+    "Alt Rushing Yards": 704,
+    "Passing Yards": 788,
+    "Receiving Yards": 2611,
+    "Receptions": 1378,
+    "Rush + Receiving Yards": 598,
+    "Rushing Yards": 1061
   },
   "sportsbooks": {
-    "DraftKings": 5924,
-    "FanDuel": 4391
+    "DraftKings": 5959,
+    "FanDuel": 4386
   },
-  "total_rows": 10315,
+  "total_rows": 10345,
   "validation_mode": "slate-size-agnostic"
 }
