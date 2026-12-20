@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 446,
-      "Receiving Yards": 2193,
-      "Receptions": 1073,
-      "Rushing Yards": 951
+      "Passing Yards": 144,
+      "Receiving Yards": 651,
+      "Receptions": 325,
+      "Rushing Yards": 230
     },
     "FanDuel": {
-      "Passing Yards": 26,
-      "Receiving Yards": 168,
-      "Receptions": 166,
-      "Rushing Yards": 80
+      "Passing Yards": 8,
+      "Receiving Yards": 55,
+      "Receptions": 53,
+      "Rushing Yards": 25
     }
   },
   "core_markets_present": [
@@ -21,76 +21,44 @@
   ],
   "duplicates": 0,
   "event_ids": [
-    "34118015",
-    "34118044",
-    "34118049",
-    "34118056",
     "34118085",
-    "34118113",
     "34118127",
-    "34118138",
     "34118146",
-    "34118190",
-    "34118230",
     "34118240",
     "34118257",
-    "36416010",
-    "36416011",
-    "36416012",
-    "36416013",
     "36416015",
-    "36416016",
-    "36416017",
-    "36416018",
-    "36416019",
     "36416020",
     "36416021",
     "36416022",
     "36416023"
   ],
   "games": [
-    "ATL Falcons @ WAS Commanders",
-    "Atlanta Falcons @ Washington Commanders",
-    "BAL Ravens @ PIT Steelers",
-    "Baltimore Ravens @ Pittsburgh Steelers",
-    "CIN Bengals @ CAR Panthers",
-    "CLE Browns @ NY Giants",
-    "Cincinnati Bengals @ Carolina Panthers",
-    "Cleveland Browns @ New York Giants",
     "DAL Cowboys @ LA Rams",
     "DEN Broncos @ LV Raiders",
     "DET Lions @ MIN Vikings",
     "Dallas Cowboys @ Los Angeles Rams",
     "Denver Broncos @ Las Vegas Raiders",
     "Detroit Lions @ Minnesota Vikings",
-    "IND Colts @ TEN Titans",
-    "Indianapolis Colts @ Tennessee Titans",
-    "JAX Jaguars @ HOU Texans",
-    "Jacksonville Jaguars @ Houston Texans",
-    "MIA Dolphins @ GB Packers",
-    "Miami Dolphins @ Green Bay Packers",
     "NE Patriots @ KC Chiefs",
-    "NO Saints @ TB Buccaneers",
     "NY Jets @ ARI Cardinals",
     "New England Patriots @ Kansas City Chiefs",
-    "New Orleans Saints @ Tampa Bay Buccaneers",
     "New York Jets @ Arizona Cardinals"
   ],
   "markets": {
-    "Alt Passing Yards": 231,
-    "Alt Receiving Yards": 1611,
-    "Alt Receptions": 945,
-    "Alt Rushing Yards": 665,
-    "Passing Yards": 472,
-    "Receiving Yards": 2361,
-    "Receptions": 1239,
-    "Rush + Receiving Yards": 567,
-    "Rushing Yards": 1031
+    "Alt Passing Yards": 56,
+    "Alt Receiving Yards": 448,
+    "Alt Receptions": 262,
+    "Alt Rushing Yards": 158,
+    "Passing Yards": 152,
+    "Receiving Yards": 706,
+    "Receptions": 378,
+    "Rush + Receiving Yards": 181,
+    "Rushing Yards": 255
   },
   "sportsbooks": {
-    "DraftKings": 5230,
-    "FanDuel": 3892
+    "DraftKings": 1531,
+    "FanDuel": 1065
   },
-  "total_rows": 9122,
+  "total_rows": 2596,
   "validation_mode": "slate-size-agnostic"
 }
