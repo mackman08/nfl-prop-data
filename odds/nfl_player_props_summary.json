@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 751,
-      "Receiving Yards": 1803,
-      "Receptions": 894,
-      "Rushing Yards": 791
+      "Passing Yards": 833,
+      "Receiving Yards": 2064,
+      "Receptions": 1033,
+      "Rushing Yards": 926
     },
     "FanDuel": {
-      "Passing Yards": 28,
-      "Receiving Yards": 123,
-      "Receptions": 121,
-      "Rushing Yards": 65
+      "Passing Yards": 32,
+      "Receiving Yards": 151,
+      "Receptions": 151,
+      "Rushing Yards": 79
     }
   },
   "core_markets_present": [
@@ -24,6 +24,7 @@
     "34118007",
     "34118010",
     "34118019",
+    "34118066",
     "34118072",
     "34118084",
     "34118139",
@@ -42,6 +43,8 @@
     "35610175",
     "36441766",
     "36441767",
+    "36441768",
+    "36441769",
     "36441770",
     "36441771",
     "36441772",
@@ -70,6 +73,7 @@
     "Jacksonville Jaguars @ Dallas Cowboys",
     "LA Chargers @ MIA Dolphins",
     "LA Rams @ SEA Seahawks",
+    "Los Angeles Chargers @ Miami Dolphins",
     "Los Angeles Rams @ Seattle Seahawks",
     "NE Patriots @ NY Jets",
     "NY Giants @ DET Lions",
@@ -77,26 +81,28 @@
     "New York Giants @ Detroit Lions",
     "SF 49ers @ KC Chiefs",
     "San Francisco 49ers @ Kansas City Chiefs",
+    "TB Buccaneers @ ATL Falcons",
     "TEN Titans @ LV Raiders",
+    "Tampa Bay Buccaneers @ Atlanta Falcons",
     "Tennessee Titans @ Las Vegas Raiders",
     "WAS Commanders @ MIN Vikings",
     "Washington Commanders @ Minnesota Vikings"
   ],
   "markets": {
-    "Alt Passing Yards": 225,
-    "Alt Receiving Yards": 1071,
-    "Alt Receptions": 658,
-    "Alt Rushing Yards": 466,
-    "Passing Yards": 779,
-    "Receiving Yards": 1926,
-    "Receptions": 1015,
-    "Rush + Receiving Yards": 427,
-    "Rushing Yards": 856
+    "Alt Passing Yards": 294,
+    "Alt Receiving Yards": 1480,
+    "Alt Receptions": 894,
+    "Alt Rushing Yards": 654,
+    "Passing Yards": 865,
+    "Receiving Yards": 2215,
+    "Receptions": 1184,
+    "Rush + Receiving Yards": 476,
+    "Rushing Yards": 1005
   },
   "sportsbooks": {
-    "DraftKings": 4666,
-    "FanDuel": 2757
+    "DraftKings": 5332,
+    "FanDuel": 3735
   },
-  "total_rows": 7423,
+  "total_rows": 9067,
   "validation_mode": "slate-size-agnostic"
 }
