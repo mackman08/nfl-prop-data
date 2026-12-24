@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 833,
-      "Receiving Yards": 2064,
-      "Receptions": 1033,
-      "Rushing Yards": 926
+      "Passing Yards": 830,
+      "Receiving Yards": 2198,
+      "Receptions": 1102,
+      "Rushing Yards": 978
     },
     "FanDuel": {
       "Passing Yards": 32,
-      "Receiving Yards": 151,
-      "Receptions": 151,
-      "Rushing Yards": 79
+      "Receiving Yards": 162,
+      "Receptions": 162,
+      "Rushing Yards": 83
     }
   },
   "core_markets_present": [
@@ -89,20 +89,20 @@
     "Washington Commanders @ Minnesota Vikings"
   ],
   "markets": {
-    "Alt Passing Yards": 294,
-    "Alt Receiving Yards": 1480,
-    "Alt Receptions": 894,
-    "Alt Rushing Yards": 654,
-    "Passing Yards": 865,
-    "Receiving Yards": 2215,
-    "Receptions": 1184,
-    "Rush + Receiving Yards": 476,
-    "Rushing Yards": 1005
+    "Alt Passing Yards": 298,
+    "Alt Receiving Yards": 1561,
+    "Alt Receptions": 941,
+    "Alt Rushing Yards": 698,
+    "Passing Yards": 862,
+    "Receiving Yards": 2360,
+    "Receptions": 1264,
+    "Rush + Receiving Yards": 509,
+    "Rushing Yards": 1061
   },
   "sportsbooks": {
-    "DraftKings": 5332,
-    "FanDuel": 3735
+    "DraftKings": 5617,
+    "FanDuel": 3937
   },
-  "total_rows": 9067,
+  "total_rows": 9554,
   "validation_mode": "slate-size-agnostic"
 }
