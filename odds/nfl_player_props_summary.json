@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 741,
-      "Receiving Yards": 2191,
-      "Receptions": 1076,
-      "Rushing Yards": 1004
+      "Passing Yards": 684,
+      "Receiving Yards": 1916,
+      "Receptions": 949,
+      "Rushing Yards": 924
     },
     "FanDuel": {
-      "Passing Yards": 30,
-      "Receiving Yards": 166,
-      "Receptions": 166,
-      "Rushing Yards": 82
+      "Passing Yards": 28,
+      "Receiving Yards": 148,
+      "Receptions": 148,
+      "Rushing Yards": 74
     }
   },
   "core_markets_present": [
@@ -23,7 +23,6 @@
   "event_ids": [
     "34118007",
     "34118010",
-    "34118019",
     "34118066",
     "34118072",
     "34118139",
@@ -36,7 +35,6 @@
     "34118262",
     "34118268",
     "34118273",
-    "35610173",
     "35610174",
     "35610175",
     "36441766",
@@ -63,8 +61,6 @@
     "Carolina Panthers @ Pittsburgh Steelers",
     "Cincinnati Bengals @ Indianapolis Colts",
     "Cleveland Browns @ Baltimore Ravens",
-    "GB Packers @ CHI Bears",
-    "Green Bay Packers @ Chicago Bears",
     "JAX Jaguars @ DAL Cowboys",
     "Jacksonville Jaguars @ Dallas Cowboys",
     "LA Chargers @ MIA Dolphins",
@@ -85,20 +81,20 @@
     "Washington Commanders @ Minnesota Vikings"
   ],
   "markets": {
-    "Alt Passing Yards": 271,
-    "Alt Receiving Yards": 1540,
-    "Alt Receptions": 913,
-    "Alt Rushing Yards": 676,
-    "Passing Yards": 771,
-    "Receiving Yards": 2357,
-    "Receptions": 1242,
-    "Rush + Receiving Yards": 607,
-    "Rushing Yards": 1086
+    "Alt Passing Yards": 248,
+    "Alt Receiving Yards": 1369,
+    "Alt Receptions": 809,
+    "Alt Rushing Yards": 620,
+    "Passing Yards": 712,
+    "Receiving Yards": 2064,
+    "Receptions": 1097,
+    "Rush + Receiving Yards": 528,
+    "Rushing Yards": 998
   },
   "sportsbooks": {
-    "DraftKings": 5619,
-    "FanDuel": 3844
+    "DraftKings": 5001,
+    "FanDuel": 3444
   },
-  "total_rows": 9463,
+  "total_rows": 8445,
   "validation_mode": "slate-size-agnostic"
 }
