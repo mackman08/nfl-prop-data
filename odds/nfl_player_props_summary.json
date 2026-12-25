@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 828,
-      "Receiving Yards": 2358,
-      "Receptions": 1159,
-      "Rushing Yards": 1035
+      "Passing Yards": 741,
+      "Receiving Yards": 2191,
+      "Receptions": 1076,
+      "Rushing Yards": 1004
     },
     "FanDuel": {
-      "Passing Yards": 32,
-      "Receiving Yards": 173,
-      "Receptions": 173,
-      "Rushing Yards": 88
+      "Passing Yards": 30,
+      "Receiving Yards": 166,
+      "Receptions": 166,
+      "Rushing Yards": 82
     }
   },
   "core_markets_present": [
@@ -26,7 +26,6 @@
     "34118019",
     "34118066",
     "34118072",
-    "34118084",
     "34118139",
     "34118163",
     "34118166",
@@ -37,7 +36,6 @@
     "34118262",
     "34118268",
     "34118273",
-    "35610172",
     "35610173",
     "35610174",
     "35610175",
@@ -67,8 +65,6 @@
     "Cleveland Browns @ Baltimore Ravens",
     "GB Packers @ CHI Bears",
     "Green Bay Packers @ Chicago Bears",
-    "HOU Texans @ PHI Eagles",
-    "Houston Texans @ Philadelphia Eagles",
     "JAX Jaguars @ DAL Cowboys",
     "Jacksonville Jaguars @ Dallas Cowboys",
     "LA Chargers @ MIA Dolphins",
@@ -89,20 +85,20 @@
     "Washington Commanders @ Minnesota Vikings"
   ],
   "markets": {
-    "Alt Passing Yards": 297,
-    "Alt Receiving Yards": 1638,
-    "Alt Receptions": 988,
-    "Alt Rushing Yards": 730,
-    "Passing Yards": 860,
-    "Receiving Yards": 2531,
-    "Receptions": 1332,
-    "Rush + Receiving Yards": 595,
-    "Rushing Yards": 1123
+    "Alt Passing Yards": 271,
+    "Alt Receiving Yards": 1540,
+    "Alt Receptions": 913,
+    "Alt Rushing Yards": 676,
+    "Passing Yards": 771,
+    "Receiving Yards": 2357,
+    "Receptions": 1242,
+    "Rush + Receiving Yards": 607,
+    "Rushing Yards": 1086
   },
   "sportsbooks": {
-    "DraftKings": 5975,
-    "FanDuel": 4119
+    "DraftKings": 5619,
+    "FanDuel": 3844
   },
-  "total_rows": 10094,
+  "total_rows": 9463,
   "validation_mode": "slate-size-agnostic"
 }
