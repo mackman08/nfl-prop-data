@@ -1,0 +1,32 @@
+{
+  "stage": 0,
+  "season": 2026,
+  "week": 16,
+  "scope": {
+    "type": "custom",
+    "description": "NFL Week 16, 2026 Regular Season — Cowboys vs. Jaguars only",
+    "games": [
+      "Jacksonville Jaguars at Dallas Cowboys"
+    ],
+    "game_date": "2026-12-27"
+  },
+  "historical_sample": {
+    "type": "L10",
+    "n": 10,
+    "description": "10 most recent completed regular-season games"
+  },
+  "historical_cutoff": {
+    "rule": "Completion of the final scheduled game of Week 15",
+    "final_week15_game": "New England Patriots at Kansas City Chiefs",
+    "final_game_date": "2026-12-21",
+    "cutoff": "After completion of the final scheduled Week 15 game on 2026-12-21"
+  },
+  "data_sources": {
+    "historical": "GitHub repository mackman08/nfl-prop-data, file data/nfl_prop_model.txt",
+    "current_sportsbook": "odds/nfl_player_props_latest.csv; FanDuel primary, DraftKings fallback only if authorized"
+  },
+  "record_count": 0,
+  "state_id": "STATE-0-W16-2026-COWBOYS-JAGUARS-L10-20261227",
+  "parent_state_id": null,
+  "records": []
+}
