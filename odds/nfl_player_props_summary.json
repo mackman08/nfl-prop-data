@@ -1,15 +1,15 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 759,
-      "Receiving Yards": 2056,
-      "Receptions": 1061,
-      "Rushing Yards": 971
+      "Passing Yards": 746,
+      "Receiving Yards": 2215,
+      "Receptions": 1128,
+      "Rushing Yards": 1014
     },
     "FanDuel": {
-      "Passing Yards": 31,
-      "Receiving Yards": 143,
-      "Receptions": 142,
+      "Passing Yards": 29,
+      "Receiving Yards": 163,
+      "Receptions": 162,
       "Rushing Yards": 81
     }
   },
@@ -25,7 +25,6 @@
     "34118059",
     "34118060",
     "34118098",
-    "34118117",
     "34118125",
     "34118126",
     "34118148",
@@ -39,7 +38,6 @@
     "34118256",
     "36462844",
     "36462845",
-    "36462846",
     "36462847",
     "36462848",
     "36462849",
@@ -55,9 +53,7 @@
     "36462859"
   ],
   "games": [
-    "BAL Ravens @ CIN Bengals",
     "BUF Bills @ MIA Dolphins",
-    "Baltimore Ravens @ Cincinnati Bengals",
     "Buffalo Bills @ Miami Dolphins",
     "DEN Broncos @ NE Patriots",
     "DET Lions @ CHI Bears",
@@ -89,20 +85,20 @@
     "Washington Commanders @ Jacksonville Jaguars"
   ],
   "markets": {
-    "Alt Passing Yards": 275,
-    "Alt Receiving Yards": 1415,
-    "Alt Receptions": 858,
-    "Alt Rushing Yards": 689,
-    "Passing Yards": 790,
-    "Receiving Yards": 2199,
-    "Receptions": 1203,
-    "Rush + Receiving Yards": 579,
-    "Rushing Yards": 1052
+    "Alt Passing Yards": 266,
+    "Alt Receiving Yards": 1533,
+    "Alt Receptions": 935,
+    "Alt Rushing Yards": 695,
+    "Passing Yards": 775,
+    "Receiving Yards": 2378,
+    "Receptions": 1290,
+    "Rush + Receiving Yards": 634,
+    "Rushing Yards": 1095
   },
   "sportsbooks": {
-    "DraftKings": 5426,
-    "FanDuel": 3634
+    "DraftKings": 5737,
+    "FanDuel": 3864
   },
-  "total_rows": 9060,
+  "total_rows": 9601,
   "validation_mode": "slate-size-agnostic"
 }
