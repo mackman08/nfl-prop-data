@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 746,
-      "Receiving Yards": 2215,
-      "Receptions": 1128,
-      "Rushing Yards": 1014
+      "Passing Yards": 747,
+      "Receiving Yards": 2339,
+      "Receptions": 1168,
+      "Rushing Yards": 1031
     },
     "FanDuel": {
       "Passing Yards": 29,
-      "Receiving Yards": 163,
-      "Receptions": 162,
-      "Rushing Yards": 81
+      "Receiving Yards": 176,
+      "Receptions": 174,
+      "Rushing Yards": 82
     }
   },
   "core_markets_present": [
@@ -85,20 +85,20 @@
     "Washington Commanders @ Jacksonville Jaguars"
   ],
   "markets": {
-    "Alt Passing Yards": 266,
-    "Alt Receiving Yards": 1533,
-    "Alt Receptions": 935,
-    "Alt Rushing Yards": 695,
-    "Passing Yards": 775,
-    "Receiving Yards": 2378,
-    "Receptions": 1290,
-    "Rush + Receiving Yards": 634,
-    "Rushing Yards": 1095
+    "Alt Passing Yards": 273,
+    "Alt Receiving Yards": 1706,
+    "Alt Receptions": 1038,
+    "Alt Rushing Yards": 722,
+    "Passing Yards": 776,
+    "Receiving Yards": 2515,
+    "Receptions": 1342,
+    "Rush + Receiving Yards": 636,
+    "Rushing Yards": 1113
   },
   "sportsbooks": {
-    "DraftKings": 5737,
-    "FanDuel": 3864
+    "DraftKings": 5921,
+    "FanDuel": 4200
   },
-  "total_rows": 9601,
+  "total_rows": 10121,
   "validation_mode": "slate-size-agnostic"
 }
