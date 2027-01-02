@@ -1,16 +1,16 @@
 {
   "core_markets_by_sportsbook": {
     "DraftKings": {
-      "Passing Yards": 747,
-      "Receiving Yards": 2339,
-      "Receptions": 1168,
-      "Rushing Yards": 1031
+      "Passing Yards": 740,
+      "Receiving Yards": 2357,
+      "Receptions": 1184,
+      "Rushing Yards": 1063
     },
     "FanDuel": {
       "Passing Yards": 29,
-      "Receiving Yards": 176,
-      "Receptions": 174,
-      "Rushing Yards": 82
+      "Receiving Yards": 178,
+      "Receptions": 176,
+      "Rushing Yards": 84
     }
   },
   "core_markets_present": [
@@ -86,19 +86,19 @@
   ],
   "markets": {
     "Alt Passing Yards": 273,
-    "Alt Receiving Yards": 1706,
-    "Alt Receptions": 1038,
-    "Alt Rushing Yards": 722,
-    "Passing Yards": 776,
-    "Receiving Yards": 2515,
-    "Receptions": 1342,
-    "Rush + Receiving Yards": 636,
-    "Rushing Yards": 1113
+    "Alt Receiving Yards": 1717,
+    "Alt Receptions": 1049,
+    "Alt Rushing Yards": 739,
+    "Passing Yards": 769,
+    "Receiving Yards": 2535,
+    "Receptions": 1360,
+    "Rush + Receiving Yards": 637,
+    "Rushing Yards": 1147
   },
   "sportsbooks": {
-    "DraftKings": 5921,
-    "FanDuel": 4200
+    "DraftKings": 5981,
+    "FanDuel": 4245
   },
-  "total_rows": 10121,
+  "total_rows": 10226,
   "validation_mode": "slate-size-agnostic"
 }
